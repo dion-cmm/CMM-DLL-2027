@@ -1,0 +1,1208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema targetNamespace="http://ws.ext.tally.arbitron.com/" version="1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element xmlns:ns1="http://ws.ext.tally.arbitron.com/" name="getCountyGeography" type="ns1:getCountyGeography" />
+  <xs:complexType name="getCountyGeography">
+    <xs:sequence>
+      <xs:element xmlns:ns2="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns2:reportingDataSet" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="reportingDataSet">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns3="http://ws.ext.tally.arbitron.com/" base="ns3:dataTransferObject">
+        <xs:sequence>
+          <xs:element name="daoCode" type="xs:int" />
+          <xs:element name="daysInReportPeriod" type="xs:int" />
+          <xs:element minOccurs="0" name="fullSurveyName" type="xs:string" />
+          <xs:element minOccurs="0" name="id" type="xs:string" />
+          <xs:element name="languagePreference" type="xs:boolean" />
+          <xs:element minOccurs="0" name="lastAccessed" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="lastModifiedDateOfFile" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="marketCode" type="xs:string" />
+          <xs:element minOccurs="0" name="marketName" type="xs:string" />
+          <xs:element name="qualitative" type="xs:boolean" />
+          <xs:element minOccurs="0" name="qualitativeDataset" type="ns3:reportingDataSet" />
+          <xs:element minOccurs="0" name="quarterCode" type="xs:string" />
+          <xs:element minOccurs="0" name="reportPeriodEndDate" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="reportPeriodName" type="xs:string" />
+          <xs:element minOccurs="0" name="reportPeriodStartDate" type="xs:dateTime" />
+          <xs:element name="revision" type="xs:int" />
+          <xs:element minOccurs="0" name="serviceCode" type="xs:string" />
+          <xs:element name="smallMarket" type="xs:boolean" />
+          <xs:element minOccurs="0" name="surveyCode" type="xs:string" />
+          <xs:element minOccurs="0" name="surveyName" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="dataTransferObject" abstract="true">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="clientRequestId" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns4="http://ws.ext.tally.arbitron.com/" name="getCountyGeographyResponse" type="ns4:getCountyGeographyResponse" />
+  <xs:complexType name="getCountyGeographyResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns5="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns5:countyGeographyList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="countyGeographyList">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns6="http://ws.ext.tally.arbitron.com/" base="ns6:errorableResult">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="geographies" nillable="true" type="ns6:countyGeography" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="errorableResult">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns7="http://ws.ext.tally.arbitron.com/" base="ns7:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="errors" nillable="true" type="ns7:requestError" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="countyGeography">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns8="http://ws.ext.tally.arbitron.com/" base="ns8:geography">
+        <xs:sequence>
+          <xs:element name="black" type="xs:boolean" />
+          <xs:element minOccurs="0" name="collectionType" type="xs:string" />
+          <xs:element minOccurs="0" name="DMAMarketCode" type="xs:string" />
+          <xs:element minOccurs="0" name="DMAMarketName" type="xs:string" />
+          <xs:element minOccurs="0" name="fullStateName" type="xs:string" />
+          <xs:element name="hispanic" type="xs:boolean" />
+          <xs:element name="languagePreference" type="xs:boolean" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="metros" nillable="true" type="ns8:marketDefinitionType" />
+          <xs:element minOccurs="0" name="parentCounty" type="xs:string" />
+          <xs:element minOccurs="0" name="parentFips" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="geography">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns9="http://ws.ext.tally.arbitron.com/" base="ns9:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="countyState" type="xs:string" />
+          <xs:element name="dma" type="xs:boolean" />
+          <xs:element minOccurs="0" name="fipsCode" type="xs:string" />
+          <xs:element name="metro" type="xs:boolean" />
+          <xs:element minOccurs="0" name="state" type="xs:string" />
+          <xs:element minOccurs="0" name="topFips" type="xs:string" />
+          <xs:element minOccurs="0" name="topFipsName" type="xs:string" />
+          <xs:element name="tsa" type="xs:boolean" />
+          <xs:element minOccurs="0" name="zipString" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="marketDefinitionType">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns10="http://ws.ext.tally.arbitron.com/" base="ns10:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="marketCode" type="xs:string" />
+          <xs:element minOccurs="0" name="marketName" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="requestError">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns11="http://ws.ext.tally.arbitron.com/" base="ns11:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="errorCode" type="xs:string" />
+          <xs:element minOccurs="0" name="message" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns12="http://ws.ext.tally.arbitron.com/" name="TallyException" type="ns12:TallyException" />
+  <xs:complexType name="TallyException">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="errorCode" type="xs:string" />
+      <xs:element minOccurs="0" name="message" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns13="http://ws.ext.tally.arbitron.com/" name="unloadDataSets" type="ns13:unloadDataSets" />
+  <xs:complexType name="unloadDataSets">
+    <xs:sequence>
+      <xs:element xmlns:ns14="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns14:reportingDataSet" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns15="http://ws.ext.tally.arbitron.com/" name="unloadDataSetsResponse" type="ns15:unloadDataSetsResponse" />
+  <xs:complexType name="unloadDataSetsResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns16="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns16:requestStatus" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="requestStatus">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns17="http://ws.ext.tally.arbitron.com/" base="ns17:errorableResult">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="details" type="xs:string" />
+          <xs:element minOccurs="0" name="status" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns18="http://ws.ext.tally.arbitron.com/" name="getFilteredStations" type="ns18:getFilteredStations" />
+  <xs:complexType name="getFilteredStations">
+    <xs:sequence>
+      <xs:element xmlns:ns19="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns19:reportingDataSet" />
+      <xs:element xmlns:ns20="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg1" type="ns20:requestFilter" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="requestFilter">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns21="http://ws.ext.tally.arbitron.com/" base="ns21:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="attribute" type="xs:string" />
+          <xs:element minOccurs="0" name="operand" type="xs:string" />
+          <xs:element minOccurs="0" name="value" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns22="http://ws.ext.tally.arbitron.com/" name="getFilteredStationsResponse" type="ns22:getFilteredStationsResponse" />
+  <xs:complexType name="getFilteredStationsResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns23="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns23:stationList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="stationList">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns24="http://ws.ext.tally.arbitron.com/" base="ns24:errorableResult">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="stationsInList" nillable="true" type="ns24:station" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="station">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns25="http://ws.ext.tally.arbitron.com/" base="ns25:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="band" type="xs:string" />
+          <xs:element minOccurs="0" name="bandName" type="xs:string" />
+          <xs:element minOccurs="0" name="bandType" type="xs:string" />
+          <xs:element minOccurs="0" name="callLetters" type="xs:string" />
+          <xs:element name="call_Letter_change" type="xs:boolean" />
+          <xs:element minOccurs="0" name="commercial_status" type="xs:string" />
+          <xs:element minOccurs="0" name="countyOfLicense" type="xs:string" />
+          <xs:element minOccurs="0" name="dmaMarketCodeOfLicense" type="xs:string" />
+          <xs:element minOccurs="0" name="dmaMarketNameOfLicense" type="xs:string" />
+          <xs:element minOccurs="0" name="forcedInFlags" type="xs:string" />
+          <xs:element minOccurs="0" name="format" type="xs:string" />
+          <xs:element name="homeToDma" type="xs:boolean" />
+          <xs:element name="homeToMetro" type="xs:boolean" />
+          <xs:element name="homeToTsa" type="xs:boolean" />
+          <xs:element name="inTheBook" type="xs:boolean" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="metrosOfLicense" nillable="true" type="ns25:marketDefinitionType" />
+          <xs:element minOccurs="0" name="name" type="xs:string" />
+          <xs:element minOccurs="0" name="owner" type="xs:string" />
+          <xs:element name="qualifiedInDma" type="xs:boolean" />
+          <xs:element name="qualifiedInMetro" type="xs:boolean" />
+          <xs:element name="qualifiedInTsa" type="xs:boolean" />
+          <xs:element name="specialActivityIndicated" type="xs:boolean" />
+          <xs:element minOccurs="0" name="stateOfLicense" type="xs:string" />
+          <xs:element minOccurs="0" name="stateOfLicenseName" type="xs:string" />
+          <xs:element name="stationCount" type="xs:int" />
+          <xs:element name="stationGroup" type="xs:boolean" />
+          <xs:element name="stationId" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns26="http://ws.ext.tally.arbitron.com/" name="getAttributeDescriptors" type="ns26:getAttributeDescriptors" />
+  <xs:complexType name="getAttributeDescriptors">
+    <xs:sequence>
+      <xs:element xmlns:ns27="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns27:reportingDataSet" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns28="http://ws.ext.tally.arbitron.com/" name="getAttributeDescriptorsResponse" type="ns28:getAttributeDescriptorsResponse" />
+  <xs:complexType name="getAttributeDescriptorsResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns29="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns29:attributeDescriptorList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="attributeDescriptorList">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns30="http://ws.ext.tally.arbitron.com/" base="ns30:errorableResult">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="attributeDescriptors" nillable="true" type="ns30:attributeDescriptor" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="attributeDescriptor">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns31="http://ws.ext.tally.arbitron.com/" base="ns31:upperToString">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="allowableOperands" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="dataType" type="xs:string" />
+          <xs:element minOccurs="0" name="description" type="xs:string" />
+          <xs:element minOccurs="0" name="entityType" type="xs:string" />
+          <xs:element minOccurs="0" name="name" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="upperToString" abstract="true">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns32="http://ws.ext.tally.arbitron.com/" base="ns32:dataTransferObject">
+        <xs:sequence />
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns33="http://ws.ext.tally.arbitron.com/" name="getLoadableDataSets" type="ns33:getLoadableDataSets" />
+  <xs:complexType name="getLoadableDataSets" />
+  <xs:element xmlns:ns34="http://ws.ext.tally.arbitron.com/" name="getLoadableDataSetsResponse" type="ns34:getLoadableDataSetsResponse" />
+  <xs:complexType name="getLoadableDataSetsResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns35="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns35:reportingDataSetList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="reportingDataSetList">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns36="http://ws.ext.tally.arbitron.com/" base="ns36:errorableResult">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="reportingDataSets" nillable="true" type="ns36:reportingDataSet" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns37="http://ws.ext.tally.arbitron.com/" name="getProgramEventEstimate" type="ns37:getProgramEventEstimate" />
+  <xs:complexType name="getProgramEventEstimate">
+    <xs:sequence>
+      <xs:element xmlns:ns38="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg0" type="ns38:programEventEstimateRequest" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="programEventEstimateRequest">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns39="http://ws.ext.tally.arbitron.com/" base="ns39:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="estimateTypeCodes" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="filterSet" type="ns39:requestFilterSet" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="programEventDefinitions" nillable="true" type="ns39:programEventDefinition" />
+          <xs:element minOccurs="0" name="qualitativeRequestFilter" type="ns39:qualitativeRequestFilter" />
+          <xs:element name="returnStationIdOnly" type="xs:boolean" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="requestFilterSet">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns40="http://ws.ext.tally.arbitron.com/" base="ns40:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="filterSets" nillable="true" type="ns40:requestFilterSet" />
+          <xs:element minOccurs="0" name="joinType" type="xs:string" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="requestFilters" nillable="true" type="ns40:requestFilter" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="programEventDefinition">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns41="http://ws.ext.tally.arbitron.com/" base="ns41:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="day" type="xs:string" />
+          <xs:element minOccurs="0" name="endQuarterHourOfDay" type="xs:string" />
+          <xs:element minOccurs="0" name="reportingDataSetId" type="xs:string" />
+          <xs:element minOccurs="0" name="resultLabel" type="xs:string" />
+          <xs:element minOccurs="0" name="startQuarterHourOfDay" type="xs:string" />
+          <xs:element minOccurs="0" name="station" type="ns41:station" />
+          <xs:element minOccurs="0" name="stationGroup" type="ns41:stationGroup" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="stationGroup">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns42="http://ws.ext.tally.arbitron.com/" base="ns42:dataTransferObject">
+        <xs:sequence>
+          <xs:element name="groupId" type="xs:int" />
+          <xs:element minOccurs="0" name="groupName" type="xs:string" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="stationsInGroup" nillable="true" type="ns42:station" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="qualitativeRequestFilter">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns43="http://ws.ext.tally.arbitron.com/" base="ns43:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="joinType" type="xs:string" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="qualitativeRequestFilters" nillable="true" type="ns43:qualitativeRequestFilter" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="targets" nillable="true" type="ns43:qualitativeInterfaceTarget" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="qualitativeInterfaceTarget">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns44="http://ws.ext.tally.arbitron.com/" base="ns44:dataTransferObject">
+        <xs:sequence>
+          <xs:element name="answer" type="xs:int" />
+          <xs:element name="category" type="xs:int" />
+          <xs:element name="question" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns45="http://ws.ext.tally.arbitron.com/" name="getProgramEventEstimateResponse" type="ns45:getProgramEventEstimateResponse" />
+  <xs:complexType name="getProgramEventEstimateResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns46="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns46:estimateResult" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="estimateResult">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns47="http://ws.ext.tally.arbitron.com/" base="ns47:errorableResult">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="estimateFootnotes" nillable="true" type="ns47:estimateFootnote" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="flightEstimates" nillable="true" type="ns47:flightEstimates" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="stationEstimates" nillable="true" type="ns47:stationEstimates" />
+          <xs:element minOccurs="0" name="totalEstimates" type="ns47:totalEstimates" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="estimateFootnote">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns48="http://ws.ext.tally.arbitron.com/" base="ns48:arbitronFootnote">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="estimateTypeCode" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="arbitronFootnote">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns49="http://ws.ext.tally.arbitron.com/" base="ns49:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="dataSetId" type="xs:string" />
+          <xs:element minOccurs="0" name="estimateName" type="xs:string" />
+          <xs:element minOccurs="0" name="footnoteDesc" type="xs:string" />
+          <xs:element name="footnoteId" type="xs:int" />
+          <xs:element minOccurs="0" name="marketCode" type="xs:string" />
+          <xs:element minOccurs="0" name="note" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="flightEstimates">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns50="http://ws.ext.tally.arbitron.com/" base="ns50:stationEstimates">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="uniqueFlightId" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="stationEstimates">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns51="http://ws.ext.tally.arbitron.com/" base="ns51:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="estimates" nillable="true" type="ns51:estimate" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="footnotes" nillable="true" type="ns51:arbitronFootnote" />
+          <xs:element name="returnStation" type="xs:boolean" />
+          <xs:element minOccurs="0" name="station" type="ns51:station" />
+          <xs:element name="stationCount" type="xs:int" />
+          <xs:element name="stationId" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="estimate">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns52="http://ws.ext.tally.arbitron.com/" base="ns52:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="breakoutValues" nillable="true" type="ns52:breakoutValue" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="estimateDefinitions" nillable="true" type="ns52:estimateDefinition" />
+          <xs:element minOccurs="0" name="estimateTypeCode" type="xs:string" />
+          <xs:element minOccurs="0" name="preferenceLevelUsed" type="xs:string" />
+          <xs:element name="value" type="xs:float" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="breakoutValue">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns53="http://ws.ext.tally.arbitron.com/" base="ns53:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="name" type="xs:string" />
+          <xs:element name="value" type="xs:float" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="estimateDefinition">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="name" type="xs:string" />
+      <xs:element minOccurs="0" name="value" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="totalEstimates">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns54="http://ws.ext.tally.arbitron.com/" base="ns54:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="estimates" nillable="true" type="ns54:estimate" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns55="http://ws.ext.tally.arbitron.com/" name="loadDataSet" type="ns55:loadDataSet" />
+  <xs:complexType name="loadDataSet">
+    <xs:sequence>
+      <xs:element xmlns:ns56="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg0" type="ns56:reportingDataSet" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns57="http://ws.ext.tally.arbitron.com/" name="loadDataSetResponse" type="ns57:loadDataSetResponse" />
+  <xs:complexType name="loadDataSetResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns58="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns58:requestStatus" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns59="http://ws.ext.tally.arbitron.com/" name="getEstimate" type="ns59:getEstimate" />
+  <xs:complexType name="getEstimate">
+    <xs:sequence>
+      <xs:element xmlns:ns60="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg0" type="ns60:estimateRequest" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="estimateRequest">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns61="http://ws.ext.tally.arbitron.com/" base="ns61:baseAnalysisTotalEstimateRequest">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="subSurveyWeeks" nillable="true" type="xs:int" />
+          <xs:element name="trend" type="xs:boolean" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="baseAnalysisTotalEstimateRequest">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns62="http://ws.ext.tally.arbitron.com/" base="ns62:baseEstimateRequest">
+        <xs:sequence>
+          <xs:element name="includeAnalysisTotal" type="xs:boolean" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="baseEstimateRequest">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns63="http://ws.ext.tally.arbitron.com/" base="ns63:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="dayparts" nillable="true" type="ns63:dayPartDefinition" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="estimateTypeCodes" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="filterSet" type="ns63:requestFilterSet" />
+          <xs:element name="maxQhThreshold" type="xs:int" />
+          <xs:element name="prefExclEvalType" type="xs:int" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="preferenceOrExclusivity" nillable="true" type="xs:string" />
+          <xs:element name="qhThreshold" type="xs:int" />
+          <xs:element name="qhThresholdEvalType" type="xs:int" />
+          <xs:element minOccurs="0" name="qualitativeRequestFilter" type="ns63:qualitativeRequestFilter" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="reportingDataSetIds" nillable="true" type="xs:string" />
+          <xs:element name="returnQuarterHoursInDaypart" type="xs:boolean" />
+          <xs:element name="returnStationIdOnly" type="xs:boolean" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="stationGroups" nillable="true" type="ns63:stationGroup" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="stations" nillable="true" type="ns63:station" />
+          <xs:element minOccurs="0" name="thresholdDef" type="ns63:thresholdDefinition" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="dayPartDefinition">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns64="http://ws.ext.tally.arbitron.com/" base="ns64:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="endDayOfWeek" type="xs:string" />
+          <xs:element minOccurs="0" name="endQuarterHourOfDay" type="xs:string" />
+          <xs:element minOccurs="0" name="startDayOfWeek" type="xs:string" />
+          <xs:element minOccurs="0" name="startQuarterHourOfDay" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="thresholdDefinition">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns65="http://ws.ext.tally.arbitron.com/" base="ns65:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="listeningType" type="xs:string" />
+          <xs:element minOccurs="0" name="locationFilters" type="xs:boolean" />
+          <xs:element minOccurs="0" name="maxInclusive" type="xs:boolean" />
+          <xs:element minOccurs="0" name="maxThreshold" type="xs:int" />
+          <xs:element minOccurs="0" name="minInclusive" type="xs:boolean" />
+          <xs:element minOccurs="0" name="minThreshold" type="xs:int" />
+          <xs:element minOccurs="0" name="thresholdType" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns66="http://ws.ext.tally.arbitron.com/" name="getEstimateResponse" type="ns66:getEstimateResponse" />
+  <xs:complexType name="getEstimateResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns67="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns67:estimateResult" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns68="http://ws.ext.tally.arbitron.com/" name="getAvailableCalculationTypesByDataSet" type="ns68:getAvailableCalculationTypesByDataSet" />
+  <xs:complexType name="getAvailableCalculationTypesByDataSet">
+    <xs:sequence>
+      <xs:element xmlns:ns69="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg0" type="ns69:reportingDataSet" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns70="http://ws.ext.tally.arbitron.com/" name="getAvailableCalculationTypesByDataSetResponse" type="ns70:getAvailableCalculationTypesByDataSetResponse" />
+  <xs:complexType name="getAvailableCalculationTypesByDataSetResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns71="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns71:estimateCalculationTypeList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="estimateCalculationTypeList">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns72="http://ws.ext.tally.arbitron.com/" base="ns72:errorableResult">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="estimateCalculationTypes" nillable="true" type="ns72:estimateCalculationType" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="estimateCalculationType">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns73="http://ws.ext.tally.arbitron.com/" base="ns73:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="code" type="xs:string" />
+          <xs:element minOccurs="0" name="description" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns74="http://ws.ext.tally.arbitron.com/" name="unloadDataSet" type="ns74:unloadDataSet" />
+  <xs:complexType name="unloadDataSet">
+    <xs:sequence>
+      <xs:element xmlns:ns75="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg0" type="ns75:reportingDataSet" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns76="http://ws.ext.tally.arbitron.com/" name="unloadDataSetResponse" type="ns76:unloadDataSetResponse" />
+  <xs:complexType name="unloadDataSetResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns77="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns77:requestStatus" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns78="http://ws.ext.tally.arbitron.com/" name="loadDataSetsAuthorized" type="ns78:loadDataSetsAuthorized" />
+  <xs:complexType name="loadDataSetsAuthorized">
+    <xs:sequence>
+      <xs:element xmlns:ns79="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns79:reportingDataSet" />
+      <xs:element xmlns:ns80="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg1" type="ns80:credentials" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="credentials">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns81="http://ws.ext.tally.arbitron.com/" base="ns81:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="password" type="xs:string" />
+          <xs:element minOccurs="0" name="userName" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns82="http://ws.ext.tally.arbitron.com/" name="loadDataSetsAuthorizedResponse" type="ns82:loadDataSetsAuthorizedResponse" />
+  <xs:complexType name="loadDataSetsAuthorizedResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns83="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns83:requestStatus" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns84="http://ws.ext.tally.arbitron.com/" name="loadDataSets" type="ns84:loadDataSets" />
+  <xs:complexType name="loadDataSets">
+    <xs:sequence>
+      <xs:element xmlns:ns85="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns85:reportingDataSet" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns86="http://ws.ext.tally.arbitron.com/" name="loadDataSetsResponse" type="ns86:loadDataSetsResponse" />
+  <xs:complexType name="loadDataSetsResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns87="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns87:requestStatus" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns88="http://ws.ext.tally.arbitron.com/" name="executeCommand" type="ns88:executeCommand" />
+  <xs:complexType name="executeCommand">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="arg0" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns89="http://ws.ext.tally.arbitron.com/" name="executeCommandResponse" type="ns89:executeCommandResponse" />
+  <xs:complexType name="executeCommandResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns90="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns90:requestStatus" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns91="http://ws.ext.tally.arbitron.com/" name="getIndexEstimate" type="ns91:getIndexEstimate" />
+  <xs:complexType name="getIndexEstimate">
+    <xs:sequence>
+      <xs:element xmlns:ns92="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg0" type="ns92:indexEstimateRequest" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="indexEstimateRequest">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns93="http://ws.ext.tally.arbitron.com/" base="ns93:estimateRequest">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="indexBreakouts" nillable="true" type="ns93:breakoutFilterDefinition" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="breakoutFilterDefinition">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns94="http://ws.ext.tally.arbitron.com/" base="ns94:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="breakoutFilter" type="ns94:requestFilterSet" />
+          <xs:element minOccurs="0" name="breakoutName" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns95="http://ws.ext.tally.arbitron.com/" name="getIndexEstimateResponse" type="ns95:getIndexEstimateResponse" />
+  <xs:complexType name="getIndexEstimateResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns96="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns96:estimateResult" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns97="http://ws.ext.tally.arbitron.com/" name="getVersion" type="ns97:getVersion" />
+  <xs:complexType name="getVersion" />
+  <xs:element xmlns:ns98="http://ws.ext.tally.arbitron.com/" name="getVersionResponse" type="ns98:getVersionResponse" />
+  <xs:complexType name="getVersionResponse">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="return" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns99="http://ws.ext.tally.arbitron.com/" name="getQualitativeValueDescriptors" type="ns99:getQualitativeValueDescriptors" />
+  <xs:complexType name="getQualitativeValueDescriptors">
+    <xs:sequence>
+      <xs:element xmlns:ns100="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns100:reportingDataSet" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns101="http://ws.ext.tally.arbitron.com/" name="getQualitativeValueDescriptorsResponse" type="ns101:getQualitativeValueDescriptorsResponse" />
+  <xs:complexType name="getQualitativeValueDescriptorsResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns102="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns102:qualitativeMetaDataList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="qualitativeMetaDataList">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns103="http://ws.ext.tally.arbitron.com/" base="ns103:errorableResult">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="qualitativeMetaDataList" nillable="true" type="ns103:qualitativeMetaData" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="qualitativeMetaData">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns104="http://ws.ext.tally.arbitron.com/" base="ns104:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="answer" type="ns104:qualitativeAnswer" />
+          <xs:element minOccurs="0" name="category" type="ns104:qualitativeCategory" />
+          <xs:element minOccurs="0" name="question" type="ns104:qualitativeQuestion" />
+          <xs:element name="sortOrder" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="qualitativeAnswer">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns105="http://ws.ext.tally.arbitron.com/" base="ns105:dataTransferObject">
+        <xs:sequence>
+          <xs:element name="id" type="xs:int" />
+          <xs:element minOccurs="0" name="label" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="qualitativeCategory">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns106="http://ws.ext.tally.arbitron.com/" base="ns106:dataTransferObject">
+        <xs:sequence>
+          <xs:element name="id" type="xs:int" />
+          <xs:element minOccurs="0" name="label" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="qualitativeQuestion">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns107="http://ws.ext.tally.arbitron.com/" base="ns107:dataTransferObject">
+        <xs:sequence>
+          <xs:element name="id" type="xs:int" />
+          <xs:element minOccurs="0" name="label" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns108="http://ws.ext.tally.arbitron.com/" name="getDuplicationAnalysisEstimate" type="ns108:getDuplicationAnalysisEstimate" />
+  <xs:complexType name="getDuplicationAnalysisEstimate">
+    <xs:sequence>
+      <xs:element xmlns:ns109="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg0" type="ns109:duplicationAnalysisRequest" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="duplicationAnalysisRequest">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns110="http://ws.ext.tally.arbitron.com/" base="ns110:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="duplicationGroup" nillable="true" type="ns110:duplicationAnalysisGroup" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="estimateTypeCodes" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="filterSet" type="ns110:requestFilterSet" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="reportingDataSetIds" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="duplicationAnalysisGroup">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns111="http://ws.ext.tally.arbitron.com/" base="ns111:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="analysisDefinitions" nillable="true" type="ns111:duplicationAnalysisDefinition" />
+          <xs:element name="includeAllStations" type="xs:boolean" />
+          <xs:element minOccurs="0" name="label" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="duplicationAnalysisDefinition">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns112="http://ws.ext.tally.arbitron.com/" base="ns112:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="dayPartDefinition" type="ns112:dayPartDefinition" />
+          <xs:element minOccurs="0" name="listeningLocation" type="xs:string" />
+          <xs:element minOccurs="0" name="station" type="ns112:station" />
+          <xs:element minOccurs="0" name="stationGroup" type="ns112:stationGroup" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns113="http://ws.ext.tally.arbitron.com/" name="getDuplicationAnalysisEstimateResponse" type="ns113:getDuplicationAnalysisEstimateResponse" />
+  <xs:complexType name="getDuplicationAnalysisEstimateResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns114="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns114:estimateResult" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns115="http://ws.ext.tally.arbitron.com/" name="getAvailableCalculationTypes" type="ns115:getAvailableCalculationTypes" />
+  <xs:complexType name="getAvailableCalculationTypes" />
+  <xs:element xmlns:ns116="http://ws.ext.tally.arbitron.com/" name="getAvailableCalculationTypesResponse" type="ns116:getAvailableCalculationTypesResponse" />
+  <xs:complexType name="getAvailableCalculationTypesResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns117="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns117:estimateCalculationTypeList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns118="http://ws.ext.tally.arbitron.com/" name="getLoadedDataSets" type="ns118:getLoadedDataSets" />
+  <xs:complexType name="getLoadedDataSets" />
+  <xs:element xmlns:ns119="http://ws.ext.tally.arbitron.com/" name="getLoadedDataSetsResponse" type="ns119:getLoadedDataSetsResponse" />
+  <xs:complexType name="getLoadedDataSetsResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns120="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns120:reportingDataSetList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns121="http://ws.ext.tally.arbitron.com/" name="getAvailableDuplicationCalculationTypes" type="ns121:getAvailableDuplicationCalculationTypes" />
+  <xs:complexType name="getAvailableDuplicationCalculationTypes" />
+  <xs:element xmlns:ns122="http://ws.ext.tally.arbitron.com/" name="getAvailableDuplicationCalculationTypesResponse" type="ns122:getAvailableDuplicationCalculationTypesResponse" />
+  <xs:complexType name="getAvailableDuplicationCalculationTypesResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns123="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns123:estimateCalculationTypeList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns124="http://ws.ext.tally.arbitron.com/" name="getAttributeValueDescriptorsByName" type="ns124:getAttributeValueDescriptorsByName" />
+  <xs:complexType name="getAttributeValueDescriptorsByName">
+    <xs:sequence>
+      <xs:element xmlns:ns125="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns125:reportingDataSet" />
+      <xs:element minOccurs="0" name="arg1" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns126="http://ws.ext.tally.arbitron.com/" name="getAttributeValueDescriptorsByNameResponse" type="ns126:getAttributeValueDescriptorsByNameResponse" />
+  <xs:complexType name="getAttributeValueDescriptorsByNameResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns127="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns127:attributeValueDescriptorList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="attributeValueDescriptorList">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns128="http://ws.ext.tally.arbitron.com/" base="ns128:errorableResult">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="attributeValueDescriptors" nillable="true" type="ns128:attributeValueDescriptor" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="attributeValueDescriptor">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns129="http://ws.ext.tally.arbitron.com/" base="ns129:upperToString">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="code" type="xs:string" />
+          <xs:element minOccurs="0" name="description" type="xs:string" />
+          <xs:element minOccurs="0" name="name" type="xs:string" />
+          <xs:element name="sortSequence" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns130="http://ws.ext.tally.arbitron.com/" name="unloadDataSetAuthorized" type="ns130:unloadDataSetAuthorized" />
+  <xs:complexType name="unloadDataSetAuthorized">
+    <xs:sequence>
+      <xs:element xmlns:ns131="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg0" type="ns131:reportingDataSet" />
+      <xs:element xmlns:ns132="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg1" type="ns132:credentials" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns133="http://ws.ext.tally.arbitron.com/" name="unloadDataSetAuthorizedResponse" type="ns133:unloadDataSetAuthorizedResponse" />
+  <xs:complexType name="unloadDataSetAuthorizedResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns134="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns134:requestStatus" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns135="http://ws.ext.tally.arbitron.com/" name="getDaypartQuarterHourCount" type="ns135:getDaypartQuarterHourCount" />
+  <xs:complexType name="getDaypartQuarterHourCount">
+    <xs:sequence>
+      <xs:element xmlns:ns136="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns136:dayPartDefinition" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns137="http://ws.ext.tally.arbitron.com/" name="getDaypartQuarterHourCountResponse" type="ns137:getDaypartQuarterHourCountResponse" />
+  <xs:complexType name="getDaypartQuarterHourCountResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns138="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns138:dayPartQuaterHourCount" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="dayPartQuaterHourCount">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns139="http://ws.ext.tally.arbitron.com/" base="ns139:errorableResult">
+        <xs:sequence>
+          <xs:element name="quarterHourCount" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns140="http://ws.ext.tally.arbitron.com/" name="getAttributeValueDescriptors" type="ns140:getAttributeValueDescriptors" />
+  <xs:complexType name="getAttributeValueDescriptors">
+    <xs:sequence>
+      <xs:element xmlns:ns141="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns141:reportingDataSet" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns142="http://ws.ext.tally.arbitron.com/" name="getAttributeValueDescriptorsResponse" type="ns142:getAttributeValueDescriptorsResponse" />
+  <xs:complexType name="getAttributeValueDescriptorsResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns143="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns143:attributeValueDescriptorList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns144="http://ws.ext.tally.arbitron.com/" name="getSchedulerEstimates" type="ns144:getSchedulerEstimates" />
+  <xs:complexType name="getSchedulerEstimates">
+    <xs:sequence>
+      <xs:element xmlns:ns145="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg0" type="ns145:schedulerEstimateRequest" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="schedulerEstimateRequest">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns146="http://ws.ext.tally.arbitron.com/" base="ns146:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="estimateTypeCodes" nillable="true" type="xs:string" />
+          <xs:element name="excludeTotalLine" type="xs:boolean" />
+          <xs:element minOccurs="0" name="filterSet" type="ns146:requestFilterSet" />
+          <xs:element minOccurs="0" name="qualitativeRequestFilter" type="ns146:qualitativeRequestFilter" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="reportingDataSetIds" nillable="true" type="xs:string" />
+          <xs:element name="returnStationIdOnly" type="xs:boolean" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="stationFlightsDefinitions" nillable="true" type="ns146:stationFlightsDefinition" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="stationGroupFlightsDefinitions" nillable="true" type="ns146:stationGroupFlightsDefinition" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="stationFlightsDefinition">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns147="http://ws.ext.tally.arbitron.com/" base="ns147:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="flightDefinitions" nillable="true" type="ns147:flightDefinition" />
+          <xs:element minOccurs="0" name="station" type="ns147:station" />
+          <xs:element default="true" name="useInTotals" type="xs:boolean" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="flightDefinition">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns148="http://ws.ext.tally.arbitron.com/" base="ns148:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="dayparts" nillable="true" type="ns148:dayPartDefinition" />
+          <xs:element minOccurs="0" name="uniqueFlightId" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="stationGroupFlightsDefinition">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns149="http://ws.ext.tally.arbitron.com/" base="ns149:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="flightDefinitions" nillable="true" type="ns149:flightDefinition" />
+          <xs:element minOccurs="0" name="stationGroup" type="ns149:stationGroup" />
+          <xs:element default="true" name="useInTotals" type="xs:boolean" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns150="http://ws.ext.tally.arbitron.com/" name="getSchedulerEstimatesResponse" type="ns150:getSchedulerEstimatesResponse" />
+  <xs:complexType name="getSchedulerEstimatesResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns151="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns151:estimateResult" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns152="http://ws.ext.tally.arbitron.com/" name="getGeography" type="ns152:getGeography" />
+  <xs:complexType name="getGeography">
+    <xs:sequence>
+      <xs:element xmlns:ns153="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns153:reportingDataSet" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns154="http://ws.ext.tally.arbitron.com/" name="getGeographyResponse" type="ns154:getGeographyResponse" />
+  <xs:complexType name="getGeographyResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns155="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns155:geographyList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="geographyList">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns156="http://ws.ext.tally.arbitron.com/" base="ns156:errorableResult">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="geographies" nillable="true" type="ns156:geography" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns157="http://ws.ext.tally.arbitron.com/" name="getNestedEstimate" type="ns157:getNestedEstimate" />
+  <xs:complexType name="getNestedEstimate">
+    <xs:sequence>
+      <xs:element xmlns:ns158="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg0" type="ns158:nestedEstimateRequest" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="nestedEstimateRequest">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns159="http://ws.ext.tally.arbitron.com/" base="ns159:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="dataSetIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="estimateDefinition" type="ns159:nestedEstimateDefinition" />
+          <xs:element name="includeAnalysisTotal" type="xs:boolean" />
+          <xs:element name="maxQhThreshold" type="xs:int" />
+          <xs:element name="prefExclEvalType" type="xs:int" />
+          <xs:element minOccurs="0" name="preferenceOrExclusivity" type="xs:string" />
+          <xs:element name="qhThreshold" type="xs:int" />
+          <xs:element name="qhThresholdEvalType" type="xs:int" />
+          <xs:element name="returnQuarterHoursInDaypart" type="xs:boolean" />
+          <xs:element name="returnStationIdOnly" type="xs:boolean" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="stationGroups" nillable="true" type="ns159:stationGroup" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="stations" nillable="true" type="ns159:station" />
+          <xs:element minOccurs="0" name="thresholdDef" type="ns159:thresholdDefinition" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="nestedEstimateDefinition">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns160="http://ws.ext.tally.arbitron.com/" base="ns160:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="customEstimateName" type="xs:string" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="dayparts" nillable="true" type="ns160:dayPartDefinition" />
+          <xs:element minOccurs="0" name="estimateType" type="ns160:estimateCalculationType" />
+          <xs:element minOccurs="0" name="filterSet" type="ns160:requestFilterSet" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="nestedEstimates" nillable="true" type="ns160:nestedEstimateDefinition" />
+          <xs:element minOccurs="0" name="qualitativeRequestFilter" type="ns160:qualitativeRequestFilter" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns161="http://ws.ext.tally.arbitron.com/" name="getNestedEstimateResponse" type="ns161:getNestedEstimateResponse" />
+  <xs:complexType name="getNestedEstimateResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns162="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns162:estimateResult" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns163="http://ws.ext.tally.arbitron.com/" name="getCountyGeographyUnion" type="ns163:getCountyGeographyUnion" />
+  <xs:complexType name="getCountyGeographyUnion">
+    <xs:sequence>
+      <xs:element xmlns:ns164="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns164:reportingDataSet" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns165="http://ws.ext.tally.arbitron.com/" name="getCountyGeographyUnionResponse" type="ns165:getCountyGeographyUnionResponse" />
+  <xs:complexType name="getCountyGeographyUnionResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns166="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns166:countyGeographyList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns167="http://ws.ext.tally.arbitron.com/" name="unloadDataSetsAuthorized" type="ns167:unloadDataSetsAuthorized" />
+  <xs:complexType name="unloadDataSetsAuthorized">
+    <xs:sequence>
+      <xs:element xmlns:ns168="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns168:reportingDataSet" />
+      <xs:element xmlns:ns169="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg1" type="ns169:credentials" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns170="http://ws.ext.tally.arbitron.com/" name="unloadDataSetsAuthorizedResponse" type="ns170:unloadDataSetsAuthorizedResponse" />
+  <xs:complexType name="unloadDataSetsAuthorizedResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns171="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns171:requestStatus" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns172="http://ws.ext.tally.arbitron.com/" name="getGeographyUnion" type="ns172:getGeographyUnion" />
+  <xs:complexType name="getGeographyUnion">
+    <xs:sequence>
+      <xs:element xmlns:ns173="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns173:reportingDataSet" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns174="http://ws.ext.tally.arbitron.com/" name="getGeographyUnionResponse" type="ns174:getGeographyUnionResponse" />
+  <xs:complexType name="getGeographyUnionResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns175="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns175:geographyList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns176="http://ws.ext.tally.arbitron.com/" name="getAvailableCalculationTypesByServiceCode" type="ns176:getAvailableCalculationTypesByServiceCode" />
+  <xs:complexType name="getAvailableCalculationTypesByServiceCode">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="arg0" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns177="http://ws.ext.tally.arbitron.com/" name="getAvailableCalculationTypesByServiceCodeResponse" type="ns177:getAvailableCalculationTypesByServiceCodeResponse" />
+  <xs:complexType name="getAvailableCalculationTypesByServiceCodeResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns178="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns178:estimateCalculationTypeList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns179="http://ws.ext.tally.arbitron.com/" name="loadDataSetAuthorized" type="ns179:loadDataSetAuthorized" />
+  <xs:complexType name="loadDataSetAuthorized">
+    <xs:sequence>
+      <xs:element xmlns:ns180="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg0" type="ns180:reportingDataSet" />
+      <xs:element xmlns:ns181="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg1" type="ns181:credentials" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns182="http://ws.ext.tally.arbitron.com/" name="loadDataSetAuthorizedResponse" type="ns182:loadDataSetAuthorizedResponse" />
+  <xs:complexType name="loadDataSetAuthorizedResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns183="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns183:requestStatus" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns184="http://ws.ext.tally.arbitron.com/" name="getDuplicationEstimate" type="ns184:getDuplicationEstimate" />
+  <xs:complexType name="getDuplicationEstimate">
+    <xs:sequence>
+      <xs:element xmlns:ns185="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg0" type="ns185:duplicationEstimateRequest" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="duplicationEstimateRequest">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns186="http://ws.ext.tally.arbitron.com/" base="ns186:baseEstimateRequest">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="subSurveyWeeks" nillable="true" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns187="http://ws.ext.tally.arbitron.com/" name="getDuplicationEstimateResponse" type="ns187:getDuplicationEstimateResponse" />
+  <xs:complexType name="getDuplicationEstimateResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns188="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns188:duplicationEstimateResult" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="duplicationEstimateResult">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns189="http://ws.ext.tally.arbitron.com/" base="ns189:errorableResult">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="estimateFootnotes" nillable="true" type="ns189:estimateFootnote" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="stationDuplicationEstimates" nillable="true" type="ns189:stationDuplicationEstimates" />
+          <xs:element minOccurs="0" name="totalEstimates" type="ns189:totalEstimates" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="stationDuplicationEstimates">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns190="http://ws.ext.tally.arbitron.com/" base="ns190:dataTransferObject">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="footnotes" nillable="true" type="ns190:arbitronFootnote" />
+          <xs:element minOccurs="0" name="station" type="ns190:station" />
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="stationEstimates" nillable="true" type="ns190:stationEstimates" />
+          <xs:element name="stationId" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns191="http://ws.ext.tally.arbitron.com/" name="getAvailableDuplicationCalculationTypesByDataSet" type="ns191:getAvailableDuplicationCalculationTypesByDataSet" />
+  <xs:complexType name="getAvailableDuplicationCalculationTypesByDataSet">
+    <xs:sequence>
+      <xs:element xmlns:ns192="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg0" type="ns192:reportingDataSet" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns193="http://ws.ext.tally.arbitron.com/" name="getAvailableDuplicationCalculationTypesByDataSetResponse" type="ns193:getAvailableDuplicationCalculationTypesByDataSetResponse" />
+  <xs:complexType name="getAvailableDuplicationCalculationTypesByDataSetResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns194="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns194:estimateCalculationTypeList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns195="http://ws.ext.tally.arbitron.com/" name="getCompositionEstimate" type="ns195:getCompositionEstimate" />
+  <xs:complexType name="getCompositionEstimate">
+    <xs:sequence>
+      <xs:element xmlns:ns196="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg0" type="ns196:compositionEstimateRequest" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="compositionEstimateRequest">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:ns197="http://ws.ext.tally.arbitron.com/" base="ns197:estimateRequest">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="compositionBreakouts" nillable="true" type="ns197:breakoutFilterDefinition" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element xmlns:ns198="http://ws.ext.tally.arbitron.com/" name="getCompositionEstimateResponse" type="ns198:getCompositionEstimateResponse" />
+  <xs:complexType name="getCompositionEstimateResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns199="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns199:estimateResult" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns200="http://ws.ext.tally.arbitron.com/" name="getStations" type="ns200:getStations" />
+  <xs:complexType name="getStations">
+    <xs:sequence>
+      <xs:element xmlns:ns201="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns201:reportingDataSet" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns202="http://ws.ext.tally.arbitron.com/" name="getStationsResponse" type="ns202:getStationsResponse" />
+  <xs:complexType name="getStationsResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns203="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns203:stationList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns204="http://ws.ext.tally.arbitron.com/" name="loadDataSetsUsingSerialized" type="ns204:loadDataSetsUsingSerialized" />
+  <xs:complexType name="loadDataSetsUsingSerialized">
+    <xs:sequence>
+      <xs:element xmlns:ns205="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns205:reportingDataSet" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns206="http://ws.ext.tally.arbitron.com/" name="loadDataSetsUsingSerializedResponse" type="ns206:loadDataSetsUsingSerializedResponse" />
+  <xs:complexType name="loadDataSetsUsingSerializedResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns207="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns207:requestStatus" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns208="http://ws.ext.tally.arbitron.com/" name="loadDataSetsUsingSerializedAuthorized" type="ns208:loadDataSetsUsingSerializedAuthorized" />
+  <xs:complexType name="loadDataSetsUsingSerializedAuthorized">
+    <xs:sequence>
+      <xs:element xmlns:ns209="http://ws.ext.tally.arbitron.com/" minOccurs="0" maxOccurs="unbounded" name="arg0" type="ns209:reportingDataSet" />
+      <xs:element xmlns:ns210="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="arg1" type="ns210:credentials" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns211="http://ws.ext.tally.arbitron.com/" name="loadDataSetsUsingSerializedAuthorizedResponse" type="ns211:loadDataSetsUsingSerializedAuthorizedResponse" />
+  <xs:complexType name="loadDataSetsUsingSerializedAuthorizedResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns212="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns212:requestStatus" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns213="http://ws.ext.tally.arbitron.com/" name="getAvailableDuplicationCalculationTypesByServiceCode" type="ns213:getAvailableDuplicationCalculationTypesByServiceCode" />
+  <xs:complexType name="getAvailableDuplicationCalculationTypesByServiceCode">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="arg0" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element xmlns:ns214="http://ws.ext.tally.arbitron.com/" name="getAvailableDuplicationCalculationTypesByServiceCodeResponse" type="ns214:getAvailableDuplicationCalculationTypesByServiceCodeResponse" />
+  <xs:complexType name="getAvailableDuplicationCalculationTypesByServiceCodeResponse">
+    <xs:sequence>
+      <xs:element xmlns:ns215="http://ws.ext.tally.arbitron.com/" minOccurs="0" name="return" type="ns215:estimateCalculationTypeList" />
+    </xs:sequence>
+  </xs:complexType>
+</xs:schema>

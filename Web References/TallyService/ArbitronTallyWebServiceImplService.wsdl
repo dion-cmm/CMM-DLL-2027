@@ -1,0 +1,886 @@
+<?xml version="1.0" encoding="utf-8"?>
+<definitions xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tns="http://ws.ext.tally.arbitron.com/" name="ArbitronTallyWebServiceImplService" targetNamespace="http://ws.ext.tally.arbitron.com/" xmlns="http://schemas.xmlsoap.org/wsdl/">
+  <types>
+    <xsd:schema>
+      <xsd:import schemaLocation="http://127.0.0.1:8080/ArbitronTallyWebServices/tally?xsd=1" namespace="http://ws.ext.tally.arbitron.com/" />
+    </xsd:schema>
+  </types>
+  <message name="getVersion">
+    <part name="parameters" element="tns:getVersion" />
+  </message>
+  <message name="getVersionResponse">
+    <part name="parameters" element="tns:getVersionResponse" />
+  </message>
+  <message name="TallyException">
+    <part name="fault" element="tns:TallyException" />
+  </message>
+  <message name="getSchedulerEstimates">
+    <part name="parameters" element="tns:getSchedulerEstimates" />
+  </message>
+  <message name="getSchedulerEstimatesResponse">
+    <part name="parameters" element="tns:getSchedulerEstimatesResponse" />
+  </message>
+  <message name="loadDataSet">
+    <part name="parameters" element="tns:loadDataSet" />
+  </message>
+  <message name="loadDataSetResponse">
+    <part name="parameters" element="tns:loadDataSetResponse" />
+  </message>
+  <message name="loadDataSetAuthorized">
+    <part name="parameters" element="tns:loadDataSetAuthorized" />
+  </message>
+  <message name="loadDataSetAuthorizedResponse">
+    <part name="parameters" element="tns:loadDataSetAuthorizedResponse" />
+  </message>
+  <message name="loadDataSets">
+    <part name="parameters" element="tns:loadDataSets" />
+  </message>
+  <message name="loadDataSetsResponse">
+    <part name="parameters" element="tns:loadDataSetsResponse" />
+  </message>
+  <message name="loadDataSetsAuthorized">
+    <part name="parameters" element="tns:loadDataSetsAuthorized" />
+  </message>
+  <message name="loadDataSetsAuthorizedResponse">
+    <part name="parameters" element="tns:loadDataSetsAuthorizedResponse" />
+  </message>
+  <message name="loadDataSetsUsingSerialized">
+    <part name="parameters" element="tns:loadDataSetsUsingSerialized" />
+  </message>
+  <message name="loadDataSetsUsingSerializedResponse">
+    <part name="parameters" element="tns:loadDataSetsUsingSerializedResponse" />
+  </message>
+  <message name="loadDataSetsUsingSerializedAuthorized">
+    <part name="parameters" element="tns:loadDataSetsUsingSerializedAuthorized" />
+  </message>
+  <message name="loadDataSetsUsingSerializedAuthorizedResponse">
+    <part name="parameters" element="tns:loadDataSetsUsingSerializedAuthorizedResponse" />
+  </message>
+  <message name="getDaypartQuarterHourCount">
+    <part name="parameters" element="tns:getDaypartQuarterHourCount" />
+  </message>
+  <message name="getDaypartQuarterHourCountResponse">
+    <part name="parameters" element="tns:getDaypartQuarterHourCountResponse" />
+  </message>
+  <message name="getDuplicationAnalysisEstimate">
+    <part name="parameters" element="tns:getDuplicationAnalysisEstimate" />
+  </message>
+  <message name="getDuplicationAnalysisEstimateResponse">
+    <part name="parameters" element="tns:getDuplicationAnalysisEstimateResponse" />
+  </message>
+  <message name="unloadDataSet">
+    <part name="parameters" element="tns:unloadDataSet" />
+  </message>
+  <message name="unloadDataSetResponse">
+    <part name="parameters" element="tns:unloadDataSetResponse" />
+  </message>
+  <message name="unloadDataSets">
+    <part name="parameters" element="tns:unloadDataSets" />
+  </message>
+  <message name="unloadDataSetsResponse">
+    <part name="parameters" element="tns:unloadDataSetsResponse" />
+  </message>
+  <message name="unloadDataSetAuthorized">
+    <part name="parameters" element="tns:unloadDataSetAuthorized" />
+  </message>
+  <message name="unloadDataSetAuthorizedResponse">
+    <part name="parameters" element="tns:unloadDataSetAuthorizedResponse" />
+  </message>
+  <message name="unloadDataSetsAuthorized">
+    <part name="parameters" element="tns:unloadDataSetsAuthorized" />
+  </message>
+  <message name="unloadDataSetsAuthorizedResponse">
+    <part name="parameters" element="tns:unloadDataSetsAuthorizedResponse" />
+  </message>
+  <message name="getLoadedDataSets">
+    <part name="parameters" element="tns:getLoadedDataSets" />
+  </message>
+  <message name="getLoadedDataSetsResponse">
+    <part name="parameters" element="tns:getLoadedDataSetsResponse" />
+  </message>
+  <message name="getLoadableDataSets">
+    <part name="parameters" element="tns:getLoadableDataSets" />
+  </message>
+  <message name="getLoadableDataSetsResponse">
+    <part name="parameters" element="tns:getLoadableDataSetsResponse" />
+  </message>
+  <message name="getEstimate">
+    <part name="parameters" element="tns:getEstimate" />
+  </message>
+  <message name="getEstimateResponse">
+    <part name="parameters" element="tns:getEstimateResponse" />
+  </message>
+  <message name="getProgramEventEstimate">
+    <part name="parameters" element="tns:getProgramEventEstimate" />
+  </message>
+  <message name="getProgramEventEstimateResponse">
+    <part name="parameters" element="tns:getProgramEventEstimateResponse" />
+  </message>
+  <message name="getCompositionEstimate">
+    <part name="parameters" element="tns:getCompositionEstimate" />
+  </message>
+  <message name="getCompositionEstimateResponse">
+    <part name="parameters" element="tns:getCompositionEstimateResponse" />
+  </message>
+  <message name="getDuplicationEstimate">
+    <part name="parameters" element="tns:getDuplicationEstimate" />
+  </message>
+  <message name="getDuplicationEstimateResponse">
+    <part name="parameters" element="tns:getDuplicationEstimateResponse" />
+  </message>
+  <message name="getStations">
+    <part name="parameters" element="tns:getStations" />
+  </message>
+  <message name="getStationsResponse">
+    <part name="parameters" element="tns:getStationsResponse" />
+  </message>
+  <message name="getFilteredStations">
+    <part name="parameters" element="tns:getFilteredStations" />
+  </message>
+  <message name="getFilteredStationsResponse">
+    <part name="parameters" element="tns:getFilteredStationsResponse" />
+  </message>
+  <message name="getAttributeDescriptors">
+    <part name="parameters" element="tns:getAttributeDescriptors" />
+  </message>
+  <message name="getAttributeDescriptorsResponse">
+    <part name="parameters" element="tns:getAttributeDescriptorsResponse" />
+  </message>
+  <message name="getQualitativeValueDescriptors">
+    <part name="parameters" element="tns:getQualitativeValueDescriptors" />
+  </message>
+  <message name="getQualitativeValueDescriptorsResponse">
+    <part name="parameters" element="tns:getQualitativeValueDescriptorsResponse" />
+  </message>
+  <message name="getAttributeValueDescriptorsByName">
+    <part name="parameters" element="tns:getAttributeValueDescriptorsByName" />
+  </message>
+  <message name="getAttributeValueDescriptorsByNameResponse">
+    <part name="parameters" element="tns:getAttributeValueDescriptorsByNameResponse" />
+  </message>
+  <message name="getAttributeValueDescriptors">
+    <part name="parameters" element="tns:getAttributeValueDescriptors" />
+  </message>
+  <message name="getAttributeValueDescriptorsResponse">
+    <part name="parameters" element="tns:getAttributeValueDescriptorsResponse" />
+  </message>
+  <message name="getAvailableCalculationTypes">
+    <part name="parameters" element="tns:getAvailableCalculationTypes" />
+  </message>
+  <message name="getAvailableCalculationTypesResponse">
+    <part name="parameters" element="tns:getAvailableCalculationTypesResponse" />
+  </message>
+  <message name="getAvailableCalculationTypesByServiceCode">
+    <part name="parameters" element="tns:getAvailableCalculationTypesByServiceCode" />
+  </message>
+  <message name="getAvailableCalculationTypesByServiceCodeResponse">
+    <part name="parameters" element="tns:getAvailableCalculationTypesByServiceCodeResponse" />
+  </message>
+  <message name="getAvailableCalculationTypesByDataSet">
+    <part name="parameters" element="tns:getAvailableCalculationTypesByDataSet" />
+  </message>
+  <message name="getAvailableCalculationTypesByDataSetResponse">
+    <part name="parameters" element="tns:getAvailableCalculationTypesByDataSetResponse" />
+  </message>
+  <message name="getAvailableDuplicationCalculationTypes">
+    <part name="parameters" element="tns:getAvailableDuplicationCalculationTypes" />
+  </message>
+  <message name="getAvailableDuplicationCalculationTypesResponse">
+    <part name="parameters" element="tns:getAvailableDuplicationCalculationTypesResponse" />
+  </message>
+  <message name="getAvailableDuplicationCalculationTypesByDataSet">
+    <part name="parameters" element="tns:getAvailableDuplicationCalculationTypesByDataSet" />
+  </message>
+  <message name="getAvailableDuplicationCalculationTypesByDataSetResponse">
+    <part name="parameters" element="tns:getAvailableDuplicationCalculationTypesByDataSetResponse" />
+  </message>
+  <message name="getAvailableDuplicationCalculationTypesByServiceCode">
+    <part name="parameters" element="tns:getAvailableDuplicationCalculationTypesByServiceCode" />
+  </message>
+  <message name="getAvailableDuplicationCalculationTypesByServiceCodeResponse">
+    <part name="parameters" element="tns:getAvailableDuplicationCalculationTypesByServiceCodeResponse" />
+  </message>
+  <message name="getGeography">
+    <part name="parameters" element="tns:getGeography" />
+  </message>
+  <message name="getGeographyResponse">
+    <part name="parameters" element="tns:getGeographyResponse" />
+  </message>
+  <message name="getGeographyUnion">
+    <part name="parameters" element="tns:getGeographyUnion" />
+  </message>
+  <message name="getGeographyUnionResponse">
+    <part name="parameters" element="tns:getGeographyUnionResponse" />
+  </message>
+  <message name="getCountyGeography">
+    <part name="parameters" element="tns:getCountyGeography" />
+  </message>
+  <message name="getCountyGeographyResponse">
+    <part name="parameters" element="tns:getCountyGeographyResponse" />
+  </message>
+  <message name="getCountyGeographyUnion">
+    <part name="parameters" element="tns:getCountyGeographyUnion" />
+  </message>
+  <message name="getCountyGeographyUnionResponse">
+    <part name="parameters" element="tns:getCountyGeographyUnionResponse" />
+  </message>
+  <message name="getNestedEstimate">
+    <part name="parameters" element="tns:getNestedEstimate" />
+  </message>
+  <message name="getNestedEstimateResponse">
+    <part name="parameters" element="tns:getNestedEstimateResponse" />
+  </message>
+  <message name="getIndexEstimate">
+    <part name="parameters" element="tns:getIndexEstimate" />
+  </message>
+  <message name="getIndexEstimateResponse">
+    <part name="parameters" element="tns:getIndexEstimateResponse" />
+  </message>
+  <message name="executeCommand">
+    <part name="parameters" element="tns:executeCommand" />
+  </message>
+  <message name="executeCommandResponse">
+    <part name="parameters" element="tns:executeCommandResponse" />
+  </message>
+  <portType name="ArbitronTallyWebServiceImpl">
+    <operation name="getVersion">
+      <input message="tns:getVersion" />
+      <output message="tns:getVersionResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getSchedulerEstimates">
+      <input message="tns:getSchedulerEstimates" />
+      <output message="tns:getSchedulerEstimatesResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="loadDataSet">
+      <input message="tns:loadDataSet" />
+      <output message="tns:loadDataSetResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="loadDataSetAuthorized">
+      <input message="tns:loadDataSetAuthorized" />
+      <output message="tns:loadDataSetAuthorizedResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="loadDataSets">
+      <input message="tns:loadDataSets" />
+      <output message="tns:loadDataSetsResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="loadDataSetsAuthorized">
+      <input message="tns:loadDataSetsAuthorized" />
+      <output message="tns:loadDataSetsAuthorizedResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="loadDataSetsUsingSerialized">
+      <input message="tns:loadDataSetsUsingSerialized" />
+      <output message="tns:loadDataSetsUsingSerializedResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="loadDataSetsUsingSerializedAuthorized">
+      <input message="tns:loadDataSetsUsingSerializedAuthorized" />
+      <output message="tns:loadDataSetsUsingSerializedAuthorizedResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getDaypartQuarterHourCount">
+      <input message="tns:getDaypartQuarterHourCount" />
+      <output message="tns:getDaypartQuarterHourCountResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getDuplicationAnalysisEstimate">
+      <input message="tns:getDuplicationAnalysisEstimate" />
+      <output message="tns:getDuplicationAnalysisEstimateResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="unloadDataSet">
+      <input message="tns:unloadDataSet" />
+      <output message="tns:unloadDataSetResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="unloadDataSets">
+      <input message="tns:unloadDataSets" />
+      <output message="tns:unloadDataSetsResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="unloadDataSetAuthorized">
+      <input message="tns:unloadDataSetAuthorized" />
+      <output message="tns:unloadDataSetAuthorizedResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="unloadDataSetsAuthorized">
+      <input message="tns:unloadDataSetsAuthorized" />
+      <output message="tns:unloadDataSetsAuthorizedResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getLoadedDataSets">
+      <input message="tns:getLoadedDataSets" />
+      <output message="tns:getLoadedDataSetsResponse" />
+    </operation>
+    <operation name="getLoadableDataSets">
+      <input message="tns:getLoadableDataSets" />
+      <output message="tns:getLoadableDataSetsResponse" />
+    </operation>
+    <operation name="getEstimate">
+      <input message="tns:getEstimate" />
+      <output message="tns:getEstimateResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getProgramEventEstimate">
+      <input message="tns:getProgramEventEstimate" />
+      <output message="tns:getProgramEventEstimateResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getCompositionEstimate">
+      <input message="tns:getCompositionEstimate" />
+      <output message="tns:getCompositionEstimateResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getDuplicationEstimate">
+      <input message="tns:getDuplicationEstimate" />
+      <output message="tns:getDuplicationEstimateResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getStations">
+      <input message="tns:getStations" />
+      <output message="tns:getStationsResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getFilteredStations">
+      <input message="tns:getFilteredStations" />
+      <output message="tns:getFilteredStationsResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getAttributeDescriptors">
+      <input message="tns:getAttributeDescriptors" />
+      <output message="tns:getAttributeDescriptorsResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getQualitativeValueDescriptors">
+      <input message="tns:getQualitativeValueDescriptors" />
+      <output message="tns:getQualitativeValueDescriptorsResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getAttributeValueDescriptorsByName">
+      <input message="tns:getAttributeValueDescriptorsByName" />
+      <output message="tns:getAttributeValueDescriptorsByNameResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getAttributeValueDescriptors">
+      <input message="tns:getAttributeValueDescriptors" />
+      <output message="tns:getAttributeValueDescriptorsResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getAvailableCalculationTypes">
+      <input message="tns:getAvailableCalculationTypes" />
+      <output message="tns:getAvailableCalculationTypesResponse" />
+    </operation>
+    <operation name="getAvailableCalculationTypesByServiceCode">
+      <input message="tns:getAvailableCalculationTypesByServiceCode" />
+      <output message="tns:getAvailableCalculationTypesByServiceCodeResponse" />
+    </operation>
+    <operation name="getAvailableCalculationTypesByDataSet">
+      <input message="tns:getAvailableCalculationTypesByDataSet" />
+      <output message="tns:getAvailableCalculationTypesByDataSetResponse" />
+    </operation>
+    <operation name="getAvailableDuplicationCalculationTypes">
+      <input message="tns:getAvailableDuplicationCalculationTypes" />
+      <output message="tns:getAvailableDuplicationCalculationTypesResponse" />
+    </operation>
+    <operation name="getAvailableDuplicationCalculationTypesByDataSet">
+      <input message="tns:getAvailableDuplicationCalculationTypesByDataSet" />
+      <output message="tns:getAvailableDuplicationCalculationTypesByDataSetResponse" />
+    </operation>
+    <operation name="getAvailableDuplicationCalculationTypesByServiceCode">
+      <input message="tns:getAvailableDuplicationCalculationTypesByServiceCode" />
+      <output message="tns:getAvailableDuplicationCalculationTypesByServiceCodeResponse" />
+    </operation>
+    <operation name="getGeography">
+      <input message="tns:getGeography" />
+      <output message="tns:getGeographyResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getGeographyUnion">
+      <input message="tns:getGeographyUnion" />
+      <output message="tns:getGeographyUnionResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getCountyGeography">
+      <input message="tns:getCountyGeography" />
+      <output message="tns:getCountyGeographyResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getCountyGeographyUnion">
+      <input message="tns:getCountyGeographyUnion" />
+      <output message="tns:getCountyGeographyUnionResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getNestedEstimate">
+      <input message="tns:getNestedEstimate" />
+      <output message="tns:getNestedEstimateResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="getIndexEstimate">
+      <input message="tns:getIndexEstimate" />
+      <output message="tns:getIndexEstimateResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+    <operation name="executeCommand">
+      <input message="tns:executeCommand" />
+      <output message="tns:executeCommandResponse" />
+      <fault name="TallyException" message="tns:TallyException" />
+    </operation>
+  </portType>
+  <binding name="ArbitronTallyWebServiceImplPortBinding" type="tns:ArbitronTallyWebServiceImpl">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <operation name="getVersion">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getSchedulerEstimates">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="loadDataSet">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="loadDataSetAuthorized">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="loadDataSets">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="loadDataSetsAuthorized">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="loadDataSetsUsingSerialized">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="loadDataSetsUsingSerializedAuthorized">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getDaypartQuarterHourCount">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getDuplicationAnalysisEstimate">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="unloadDataSet">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="unloadDataSets">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="unloadDataSetAuthorized">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="unloadDataSetsAuthorized">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getLoadedDataSets">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getLoadableDataSets">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getEstimate">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getProgramEventEstimate">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getCompositionEstimate">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getDuplicationEstimate">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getStations">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getFilteredStations">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getAttributeDescriptors">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getQualitativeValueDescriptors">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getAttributeValueDescriptorsByName">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getAttributeValueDescriptors">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getAvailableCalculationTypes">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getAvailableCalculationTypesByServiceCode">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getAvailableCalculationTypesByDataSet">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getAvailableDuplicationCalculationTypes">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getAvailableDuplicationCalculationTypesByDataSet">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getAvailableDuplicationCalculationTypesByServiceCode">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getGeography">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getGeographyUnion">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getCountyGeography">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getCountyGeographyUnion">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getNestedEstimate">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="getIndexEstimate">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+    <operation name="executeCommand">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+      <fault name="TallyException">
+        <soap:fault use="literal" name="TallyException" namespace="" />
+      </fault>
+    </operation>
+  </binding>
+  <service name="ArbitronTallyWebServiceImplService">
+    <port name="ArbitronTallyWebServiceImplPort" binding="tns:ArbitronTallyWebServiceImplPortBinding">
+      <soap:address location="http://127.0.0.1:8080/ArbitronTallyWebServices/tally" />
+    </port>
+  </service>
+</definitions>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<discovery xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://schemas.xmlsoap.org/disco/">
+  <contractRef ref="https://www.criticalmassmedia.com/cornerstone.asmx?wsdl" docRef="https://www.criticalmassmedia.com/cornerstone.asmx" xmlns="http://schemas.xmlsoap.org/disco/scl/" />
+  <soap address="https://www.criticalmassmedia.com/cornerstone.asmx" xmlns:q1="http://www.criticalmassmedia.com/" binding="q1:cornerstoneSoap" xmlns="http://schemas.xmlsoap.org/disco/soap/" />
+  <soap address="https://www.criticalmassmedia.com/cornerstone.asmx" xmlns:q2="http://www.criticalmassmedia.com/" binding="q2:cornerstoneSoap12" xmlns="http://schemas.xmlsoap.org/disco/soap/" />
+</discovery>

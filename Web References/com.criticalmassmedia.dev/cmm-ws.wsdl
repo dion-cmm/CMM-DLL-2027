@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://www.criticalmassmedia.com/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://www.criticalmassmedia.com/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types />
+  <wsdl:portType name="cmm_wsSoap" />
+  <wsdl:portType name="cmm_wsSoap12" />
+  <wsdl:binding name="cmm_wsSoap" type="tns:cmm_wsSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+  </wsdl:binding>
+  <wsdl:binding name="cmm_wsSoap12" type="tns:cmm_wsSoap12">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+  </wsdl:binding>
+  <wsdl:service name="cmm_ws">
+    <wsdl:port name="cmm_wsSoap" binding="tns:cmm_wsSoap">
+      <soap:address location="https://dev.criticalmassmedia.com/www.criticalmassmedia.com/cmm-ws.asmx" />
+    </wsdl:port>
+    <wsdl:port name="cmm_wsSoap12" binding="tns:cmm_wsSoap12">
+      <soap12:address location="https://dev.criticalmassmedia.com/www.criticalmassmedia.com/cmm-ws.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,2337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:tns="http://www.mediamonitors.com/MMWebServices/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" targetNamespace="http://www.mediamonitors.com/MMWebServices/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://www.mediamonitors.com/MMWebServices/">
+      <s:element name="VerifyMe">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VerifyMeResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VerifyMeResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetEncryptedCodeWithPadding">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="stationID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="aircheckID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="startTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="endTimeStr" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="paddingBefore" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="paddingAfter" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetEncryptedCodeWithPaddingResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetEncryptedCodeWithPaddingResult" type="s:base64Binary" />
+            <s:element minOccurs="0" maxOccurs="1" name="flag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="licensedStartTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="licensedEndTimeStr" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetEncryptedCode">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="stationID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="aircheckID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="startTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="endTimeStr" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetEncryptedCodeResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetEncryptedCodeResult" type="s:base64Binary" />
+            <s:element minOccurs="0" maxOccurs="1" name="flag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="licensedStartTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="licensedEndTimeStr" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetEncryptedCodeWithPadding2">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="stationID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="aircheckID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="startTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="endTimeStr" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="paddingBefore" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="paddingAfter" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetEncryptedCodeWithPadding2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetEncryptedCodeWithPadding2Result" type="s:base64Binary" />
+            <s:element minOccurs="0" maxOccurs="1" name="flag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="licensedStartTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="licensedEndTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="mediaServer" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ShowMyIPAddress">
+        <s:complexType />
+      </s:element>
+      <s:element name="ShowMyIPAddressResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ShowMyIPAddressResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMediaServer">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="stationID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMediaServerResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMediaServerResult" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="flag" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAirPlaySnapshot">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="stationID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="startTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="endTimeStr" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAirPlaySnapshotResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAirPlaySnapshotResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAirPlaySnapshotString">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="stationID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="startTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="endTimeStr" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAirPlaySnapshotStringResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAirPlaySnapshotStringResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAirPlayChangesAfterSequence">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="maximum_rows" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="sequenceID" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAirPlayChangesAfterSequenceResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAirPlayChangesAfterSequenceResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAirPlayChangesAfterSequenceString">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="maximum_rows" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="sequenceID" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAirPlayChangesAfterSequenceStringResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAirPlayChangesAfterSequenceStringResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAirPlayChangesAfterSequenceStringForTimePeriod">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="maximum_rows" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="sequenceID" type="s:long" />
+            <s:element minOccurs="0" maxOccurs="1" name="startTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="endTimeStr" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAirPlayChangesAfterSequenceStringForTimePeriodResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAirPlayChangesAfterSequenceStringForTimePeriodResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCreativeAirPlay">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="creativeID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="startTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="endTimeStr" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCreativeAirPlayResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetCreativeAirPlayResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCreativeAirPlayString">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="creativeID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="startTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="endTimeStr" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCreativeAirPlayStringResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetCreativeAirPlayStringResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCreativeAircheckID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="creativeID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCreativeAircheckIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetCreativeAircheckIDResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMetaTitleIDChangesAfterSequence">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="maximum_rows" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="sequence" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMetaTitleIDChangesAfterSequenceResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMetaTitleIDChangesAfterSequenceResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetTitleAssignmentChangesAfterSequence">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="maximum_rows" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="sequence" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetTitleAssignmentChangesAfterSequenceResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetTitleAssignmentChangesAfterSequenceResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAircheckCreativeID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="aircheckID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAircheckCreativeIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAircheckCreativeIDResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStationInfo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="stationID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStationInfoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetStationInfoResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLicensedStations">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLicensedStationsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLicensedStationsResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLatestCreativeIDs">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="startTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="endTimeStr" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLatestCreativeIDsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLatestCreativeIDsResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetNumberOfSequenceForClient">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="start_sequence_id" type="s:long" />
+            <s:element minOccurs="1" maxOccurs="1" name="end_sequence_id" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetNumberOfSequenceForClientResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="GetNumberOfSequenceForClientResult" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRemainingNumberOfSequenceForClient">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="start_sequence_id" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRemainingNumberOfSequenceForClientResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="GetRemainingNumberOfSequenceForClientResult" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="NR_Get_Network_Advertisers_For_Reporting">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="startTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="endTimeStr" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="NR_Get_Network_Advertisers_For_ReportingResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="NR_Get_Network_Advertisers_For_ReportingResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="NR_ISCI_Report">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="startTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="endTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Title_Ids" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="NR_ISCI_ReportResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="NR_ISCI_ReportResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="NA_ISCI_Report_by_ISCI">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="startTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="endTimeStr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Title_Ids" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ISCIs" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="returnAll_ISCIs" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="StationIDs" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="returnAdvertiserInfo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="returnStationInfo" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="NA_ISCI_Report_by_ISCIResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="NA_ISCI_Report_by_ISCIResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStationOutage">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="StartDate" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="EndDate" type="s:dateTime" />
+            <s:element minOccurs="0" maxOccurs="1" name="StationIDList" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MarketIDList" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStationOutageResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetStationOutageResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="string" nillable="true" type="s:string" />
+      <s:element name="DataSet" nillable="true">
+        <s:complexType>
+          <s:sequence>
+            <s:element ref="s:schema" />
+            <s:any />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="long" type="s:long" />
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="VerifyMeSoapIn">
+    <wsdl:part name="parameters" element="tns:VerifyMe" />
+  </wsdl:message>
+  <wsdl:message name="VerifyMeSoapOut">
+    <wsdl:part name="parameters" element="tns:VerifyMeResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetEncryptedCodeWithPaddingSoapIn">
+    <wsdl:part name="parameters" element="tns:GetEncryptedCodeWithPadding" />
+  </wsdl:message>
+  <wsdl:message name="GetEncryptedCodeWithPaddingSoapOut">
+    <wsdl:part name="parameters" element="tns:GetEncryptedCodeWithPaddingResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetEncryptedCodeSoapIn">
+    <wsdl:part name="parameters" element="tns:GetEncryptedCode" />
+  </wsdl:message>
+  <wsdl:message name="GetEncryptedCodeSoapOut">
+    <wsdl:part name="parameters" element="tns:GetEncryptedCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetEncryptedCodeWithPadding2SoapIn">
+    <wsdl:part name="parameters" element="tns:GetEncryptedCodeWithPadding2" />
+  </wsdl:message>
+  <wsdl:message name="GetEncryptedCodeWithPadding2SoapOut">
+    <wsdl:part name="parameters" element="tns:GetEncryptedCodeWithPadding2Response" />
+  </wsdl:message>
+  <wsdl:message name="ShowMyIPAddressSoapIn">
+    <wsdl:part name="parameters" element="tns:ShowMyIPAddress" />
+  </wsdl:message>
+  <wsdl:message name="ShowMyIPAddressSoapOut">
+    <wsdl:part name="parameters" element="tns:ShowMyIPAddressResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMediaServerSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMediaServer" />
+  </wsdl:message>
+  <wsdl:message name="GetMediaServerSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMediaServerResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlaySnapshotSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAirPlaySnapshot" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlaySnapshotSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAirPlaySnapshotResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlaySnapshotStringSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAirPlaySnapshotString" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlaySnapshotStringSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAirPlaySnapshotStringResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAirPlayChangesAfterSequence" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAirPlayChangesAfterSequenceResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceStringSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAirPlayChangesAfterSequenceString" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceStringSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAirPlayChangesAfterSequenceStringResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceStringForTimePeriodSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAirPlayChangesAfterSequenceStringForTimePeriod" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceStringForTimePeriodSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAirPlayChangesAfterSequenceStringForTimePeriodResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAirPlaySoapIn">
+    <wsdl:part name="parameters" element="tns:GetCreativeAirPlay" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAirPlaySoapOut">
+    <wsdl:part name="parameters" element="tns:GetCreativeAirPlayResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAirPlayStringSoapIn">
+    <wsdl:part name="parameters" element="tns:GetCreativeAirPlayString" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAirPlayStringSoapOut">
+    <wsdl:part name="parameters" element="tns:GetCreativeAirPlayStringResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAircheckIDSoapIn">
+    <wsdl:part name="parameters" element="tns:GetCreativeAircheckID" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAircheckIDSoapOut">
+    <wsdl:part name="parameters" element="tns:GetCreativeAircheckIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMetaTitleIDChangesAfterSequenceSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMetaTitleIDChangesAfterSequence" />
+  </wsdl:message>
+  <wsdl:message name="GetMetaTitleIDChangesAfterSequenceSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMetaTitleIDChangesAfterSequenceResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetTitleAssignmentChangesAfterSequenceSoapIn">
+    <wsdl:part name="parameters" element="tns:GetTitleAssignmentChangesAfterSequence" />
+  </wsdl:message>
+  <wsdl:message name="GetTitleAssignmentChangesAfterSequenceSoapOut">
+    <wsdl:part name="parameters" element="tns:GetTitleAssignmentChangesAfterSequenceResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAircheckCreativeIDSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAircheckCreativeID" />
+  </wsdl:message>
+  <wsdl:message name="GetAircheckCreativeIDSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAircheckCreativeIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetStationInfoSoapIn">
+    <wsdl:part name="parameters" element="tns:GetStationInfo" />
+  </wsdl:message>
+  <wsdl:message name="GetStationInfoSoapOut">
+    <wsdl:part name="parameters" element="tns:GetStationInfoResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedStationsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLicensedStations" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedStationsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLicensedStationsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLatestCreativeIDsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLatestCreativeIDs" />
+  </wsdl:message>
+  <wsdl:message name="GetLatestCreativeIDsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLatestCreativeIDsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetNumberOfSequenceForClientSoapIn">
+    <wsdl:part name="parameters" element="tns:GetNumberOfSequenceForClient" />
+  </wsdl:message>
+  <wsdl:message name="GetNumberOfSequenceForClientSoapOut">
+    <wsdl:part name="parameters" element="tns:GetNumberOfSequenceForClientResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetRemainingNumberOfSequenceForClientSoapIn">
+    <wsdl:part name="parameters" element="tns:GetRemainingNumberOfSequenceForClient" />
+  </wsdl:message>
+  <wsdl:message name="GetRemainingNumberOfSequenceForClientSoapOut">
+    <wsdl:part name="parameters" element="tns:GetRemainingNumberOfSequenceForClientResponse" />
+  </wsdl:message>
+  <wsdl:message name="NR_Get_Network_Advertisers_For_ReportingSoapIn">
+    <wsdl:part name="parameters" element="tns:NR_Get_Network_Advertisers_For_Reporting" />
+  </wsdl:message>
+  <wsdl:message name="NR_Get_Network_Advertisers_For_ReportingSoapOut">
+    <wsdl:part name="parameters" element="tns:NR_Get_Network_Advertisers_For_ReportingResponse" />
+  </wsdl:message>
+  <wsdl:message name="NR_ISCI_ReportSoapIn">
+    <wsdl:part name="parameters" element="tns:NR_ISCI_Report" />
+  </wsdl:message>
+  <wsdl:message name="NR_ISCI_ReportSoapOut">
+    <wsdl:part name="parameters" element="tns:NR_ISCI_ReportResponse" />
+  </wsdl:message>
+  <wsdl:message name="NA_ISCI_Report_by_ISCISoapIn">
+    <wsdl:part name="parameters" element="tns:NA_ISCI_Report_by_ISCI" />
+  </wsdl:message>
+  <wsdl:message name="NA_ISCI_Report_by_ISCISoapOut">
+    <wsdl:part name="parameters" element="tns:NA_ISCI_Report_by_ISCIResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetStationOutageSoapIn">
+    <wsdl:part name="parameters" element="tns:GetStationOutage" />
+  </wsdl:message>
+  <wsdl:message name="GetStationOutageSoapOut">
+    <wsdl:part name="parameters" element="tns:GetStationOutageResponse" />
+  </wsdl:message>
+  <wsdl:message name="VerifyMeHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="VerifyMeHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="ShowMyIPAddressHttpGetIn" />
+  <wsdl:message name="ShowMyIPAddressHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlaySnapshotHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="stationID" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlaySnapshotHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlaySnapshotStringHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="stationID" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlaySnapshotStringHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="maximum_rows" type="s:string" />
+    <wsdl:part name="sequenceID" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceStringHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="maximum_rows" type="s:string" />
+    <wsdl:part name="sequenceID" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceStringHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceStringForTimePeriodHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="maximum_rows" type="s:string" />
+    <wsdl:part name="sequenceID" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceStringForTimePeriodHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAirPlayHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="creativeID" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAirPlayHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAirPlayStringHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="creativeID" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAirPlayStringHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAircheckIDHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="creativeID" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAircheckIDHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetMetaTitleIDChangesAfterSequenceHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="maximum_rows" type="s:string" />
+    <wsdl:part name="sequence" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetMetaTitleIDChangesAfterSequenceHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetTitleAssignmentChangesAfterSequenceHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="maximum_rows" type="s:string" />
+    <wsdl:part name="sequence" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetTitleAssignmentChangesAfterSequenceHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetAircheckCreativeIDHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="aircheckID" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetAircheckCreativeIDHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetStationInfoHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="stationID" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetStationInfoHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedStationsHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedStationsHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetLatestCreativeIDsHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLatestCreativeIDsHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetNumberOfSequenceForClientHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="start_sequence_id" type="s:string" />
+    <wsdl:part name="end_sequence_id" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetNumberOfSequenceForClientHttpGetOut">
+    <wsdl:part name="Body" element="tns:long" />
+  </wsdl:message>
+  <wsdl:message name="GetRemainingNumberOfSequenceForClientHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="start_sequence_id" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetRemainingNumberOfSequenceForClientHttpGetOut">
+    <wsdl:part name="Body" element="tns:long" />
+  </wsdl:message>
+  <wsdl:message name="NR_Get_Network_Advertisers_For_ReportingHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="NR_Get_Network_Advertisers_For_ReportingHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="NR_ISCI_ReportHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+    <wsdl:part name="Title_Ids" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="NR_ISCI_ReportHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="NA_ISCI_Report_by_ISCIHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+    <wsdl:part name="Title_Ids" type="s:string" />
+    <wsdl:part name="ISCIs" type="s:string" />
+    <wsdl:part name="returnAll_ISCIs" type="s:string" />
+    <wsdl:part name="StationIDs" type="s:string" />
+    <wsdl:part name="returnAdvertiserInfo" type="s:string" />
+    <wsdl:part name="returnStationInfo" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="NA_ISCI_Report_by_ISCIHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetStationOutageHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="StartDate" type="s:string" />
+    <wsdl:part name="EndDate" type="s:string" />
+    <wsdl:part name="StationIDList" type="s:string" />
+    <wsdl:part name="MarketIDList" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetStationOutageHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="VerifyMeHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="VerifyMeHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="ShowMyIPAddressHttpPostIn" />
+  <wsdl:message name="ShowMyIPAddressHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlaySnapshotHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="stationID" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlaySnapshotHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlaySnapshotStringHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="stationID" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlaySnapshotStringHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="maximum_rows" type="s:string" />
+    <wsdl:part name="sequenceID" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceStringHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="maximum_rows" type="s:string" />
+    <wsdl:part name="sequenceID" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceStringHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceStringForTimePeriodHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="maximum_rows" type="s:string" />
+    <wsdl:part name="sequenceID" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetAirPlayChangesAfterSequenceStringForTimePeriodHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAirPlayHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="creativeID" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAirPlayHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAirPlayStringHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="creativeID" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAirPlayStringHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAircheckIDHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="creativeID" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetCreativeAircheckIDHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetMetaTitleIDChangesAfterSequenceHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="maximum_rows" type="s:string" />
+    <wsdl:part name="sequence" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetMetaTitleIDChangesAfterSequenceHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetTitleAssignmentChangesAfterSequenceHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="maximum_rows" type="s:string" />
+    <wsdl:part name="sequence" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetTitleAssignmentChangesAfterSequenceHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetAircheckCreativeIDHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="aircheckID" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetAircheckCreativeIDHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetStationInfoHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="stationID" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetStationInfoHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedStationsHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedStationsHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetLatestCreativeIDsHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLatestCreativeIDsHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetNumberOfSequenceForClientHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="start_sequence_id" type="s:string" />
+    <wsdl:part name="end_sequence_id" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetNumberOfSequenceForClientHttpPostOut">
+    <wsdl:part name="Body" element="tns:long" />
+  </wsdl:message>
+  <wsdl:message name="GetRemainingNumberOfSequenceForClientHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="start_sequence_id" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetRemainingNumberOfSequenceForClientHttpPostOut">
+    <wsdl:part name="Body" element="tns:long" />
+  </wsdl:message>
+  <wsdl:message name="NR_Get_Network_Advertisers_For_ReportingHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="NR_Get_Network_Advertisers_For_ReportingHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="NR_ISCI_ReportHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+    <wsdl:part name="Title_Ids" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="NR_ISCI_ReportHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="NA_ISCI_Report_by_ISCIHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="startTimeStr" type="s:string" />
+    <wsdl:part name="endTimeStr" type="s:string" />
+    <wsdl:part name="Title_Ids" type="s:string" />
+    <wsdl:part name="ISCIs" type="s:string" />
+    <wsdl:part name="returnAll_ISCIs" type="s:string" />
+    <wsdl:part name="StationIDs" type="s:string" />
+    <wsdl:part name="returnAdvertiserInfo" type="s:string" />
+    <wsdl:part name="returnStationInfo" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="NA_ISCI_Report_by_ISCIHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetStationOutageHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="StartDate" type="s:string" />
+    <wsdl:part name="EndDate" type="s:string" />
+    <wsdl:part name="StationIDList" type="s:string" />
+    <wsdl:part name="MarketIDList" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetStationOutageHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:portType name="Service1Soap">
+    <wsdl:operation name="VerifyMe">
+      <wsdl:input message="tns:VerifyMeSoapIn" />
+      <wsdl:output message="tns:VerifyMeSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetEncryptedCodeWithPadding">
+      <wsdl:input message="tns:GetEncryptedCodeWithPaddingSoapIn" />
+      <wsdl:output message="tns:GetEncryptedCodeWithPaddingSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetEncryptedCode">
+      <wsdl:input message="tns:GetEncryptedCodeSoapIn" />
+      <wsdl:output message="tns:GetEncryptedCodeSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetEncryptedCodeWithPadding2">
+      <wsdl:input message="tns:GetEncryptedCodeWithPadding2SoapIn" />
+      <wsdl:output message="tns:GetEncryptedCodeWithPadding2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ShowMyIPAddress">
+      <wsdl:input message="tns:ShowMyIPAddressSoapIn" />
+      <wsdl:output message="tns:ShowMyIPAddressSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMediaServer">
+      <wsdl:input message="tns:GetMediaServerSoapIn" />
+      <wsdl:output message="tns:GetMediaServerSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlaySnapshot">
+      <wsdl:input message="tns:GetAirPlaySnapshotSoapIn" />
+      <wsdl:output message="tns:GetAirPlaySnapshotSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlaySnapshotString">
+      <wsdl:input message="tns:GetAirPlaySnapshotStringSoapIn" />
+      <wsdl:output message="tns:GetAirPlaySnapshotStringSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequence">
+      <wsdl:input message="tns:GetAirPlayChangesAfterSequenceSoapIn" />
+      <wsdl:output message="tns:GetAirPlayChangesAfterSequenceSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequenceString">
+      <wsdl:input message="tns:GetAirPlayChangesAfterSequenceStringSoapIn" />
+      <wsdl:output message="tns:GetAirPlayChangesAfterSequenceStringSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequenceStringForTimePeriod">
+      <wsdl:input message="tns:GetAirPlayChangesAfterSequenceStringForTimePeriodSoapIn" />
+      <wsdl:output message="tns:GetAirPlayChangesAfterSequenceStringForTimePeriodSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAirPlay">
+      <wsdl:input message="tns:GetCreativeAirPlaySoapIn" />
+      <wsdl:output message="tns:GetCreativeAirPlaySoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAirPlayString">
+      <wsdl:input message="tns:GetCreativeAirPlayStringSoapIn" />
+      <wsdl:output message="tns:GetCreativeAirPlayStringSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAircheckID">
+      <wsdl:input message="tns:GetCreativeAircheckIDSoapIn" />
+      <wsdl:output message="tns:GetCreativeAircheckIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMetaTitleIDChangesAfterSequence">
+      <wsdl:input message="tns:GetMetaTitleIDChangesAfterSequenceSoapIn" />
+      <wsdl:output message="tns:GetMetaTitleIDChangesAfterSequenceSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTitleAssignmentChangesAfterSequence">
+      <wsdl:input message="tns:GetTitleAssignmentChangesAfterSequenceSoapIn" />
+      <wsdl:output message="tns:GetTitleAssignmentChangesAfterSequenceSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAircheckCreativeID">
+      <wsdl:input message="tns:GetAircheckCreativeIDSoapIn" />
+      <wsdl:output message="tns:GetAircheckCreativeIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStationInfo">
+      <wsdl:input message="tns:GetStationInfoSoapIn" />
+      <wsdl:output message="tns:GetStationInfoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedStations">
+      <wsdl:input message="tns:GetLicensedStationsSoapIn" />
+      <wsdl:output message="tns:GetLicensedStationsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLatestCreativeIDs">
+      <wsdl:input message="tns:GetLatestCreativeIDsSoapIn" />
+      <wsdl:output message="tns:GetLatestCreativeIDsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetNumberOfSequenceForClient">
+      <wsdl:input message="tns:GetNumberOfSequenceForClientSoapIn" />
+      <wsdl:output message="tns:GetNumberOfSequenceForClientSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRemainingNumberOfSequenceForClient">
+      <wsdl:input message="tns:GetRemainingNumberOfSequenceForClientSoapIn" />
+      <wsdl:output message="tns:GetRemainingNumberOfSequenceForClientSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="NR_Get_Network_Advertisers_For_Reporting">
+      <wsdl:input message="tns:NR_Get_Network_Advertisers_For_ReportingSoapIn" />
+      <wsdl:output message="tns:NR_Get_Network_Advertisers_For_ReportingSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="NR_ISCI_Report">
+      <wsdl:input message="tns:NR_ISCI_ReportSoapIn" />
+      <wsdl:output message="tns:NR_ISCI_ReportSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="NA_ISCI_Report_by_ISCI">
+      <wsdl:input message="tns:NA_ISCI_Report_by_ISCISoapIn" />
+      <wsdl:output message="tns:NA_ISCI_Report_by_ISCISoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStationOutage">
+      <wsdl:input message="tns:GetStationOutageSoapIn" />
+      <wsdl:output message="tns:GetStationOutageSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="Service1HttpGet">
+    <wsdl:operation name="VerifyMe">
+      <wsdl:input message="tns:VerifyMeHttpGetIn" />
+      <wsdl:output message="tns:VerifyMeHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ShowMyIPAddress">
+      <wsdl:input message="tns:ShowMyIPAddressHttpGetIn" />
+      <wsdl:output message="tns:ShowMyIPAddressHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlaySnapshot">
+      <wsdl:input message="tns:GetAirPlaySnapshotHttpGetIn" />
+      <wsdl:output message="tns:GetAirPlaySnapshotHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlaySnapshotString">
+      <wsdl:input message="tns:GetAirPlaySnapshotStringHttpGetIn" />
+      <wsdl:output message="tns:GetAirPlaySnapshotStringHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequence">
+      <wsdl:input message="tns:GetAirPlayChangesAfterSequenceHttpGetIn" />
+      <wsdl:output message="tns:GetAirPlayChangesAfterSequenceHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequenceString">
+      <wsdl:input message="tns:GetAirPlayChangesAfterSequenceStringHttpGetIn" />
+      <wsdl:output message="tns:GetAirPlayChangesAfterSequenceStringHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequenceStringForTimePeriod">
+      <wsdl:input message="tns:GetAirPlayChangesAfterSequenceStringForTimePeriodHttpGetIn" />
+      <wsdl:output message="tns:GetAirPlayChangesAfterSequenceStringForTimePeriodHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAirPlay">
+      <wsdl:input message="tns:GetCreativeAirPlayHttpGetIn" />
+      <wsdl:output message="tns:GetCreativeAirPlayHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAirPlayString">
+      <wsdl:input message="tns:GetCreativeAirPlayStringHttpGetIn" />
+      <wsdl:output message="tns:GetCreativeAirPlayStringHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAircheckID">
+      <wsdl:input message="tns:GetCreativeAircheckIDHttpGetIn" />
+      <wsdl:output message="tns:GetCreativeAircheckIDHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMetaTitleIDChangesAfterSequence">
+      <wsdl:input message="tns:GetMetaTitleIDChangesAfterSequenceHttpGetIn" />
+      <wsdl:output message="tns:GetMetaTitleIDChangesAfterSequenceHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTitleAssignmentChangesAfterSequence">
+      <wsdl:input message="tns:GetTitleAssignmentChangesAfterSequenceHttpGetIn" />
+      <wsdl:output message="tns:GetTitleAssignmentChangesAfterSequenceHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAircheckCreativeID">
+      <wsdl:input message="tns:GetAircheckCreativeIDHttpGetIn" />
+      <wsdl:output message="tns:GetAircheckCreativeIDHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStationInfo">
+      <wsdl:input message="tns:GetStationInfoHttpGetIn" />
+      <wsdl:output message="tns:GetStationInfoHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedStations">
+      <wsdl:input message="tns:GetLicensedStationsHttpGetIn" />
+      <wsdl:output message="tns:GetLicensedStationsHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLatestCreativeIDs">
+      <wsdl:input message="tns:GetLatestCreativeIDsHttpGetIn" />
+      <wsdl:output message="tns:GetLatestCreativeIDsHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetNumberOfSequenceForClient">
+      <wsdl:input message="tns:GetNumberOfSequenceForClientHttpGetIn" />
+      <wsdl:output message="tns:GetNumberOfSequenceForClientHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRemainingNumberOfSequenceForClient">
+      <wsdl:input message="tns:GetRemainingNumberOfSequenceForClientHttpGetIn" />
+      <wsdl:output message="tns:GetRemainingNumberOfSequenceForClientHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="NR_Get_Network_Advertisers_For_Reporting">
+      <wsdl:input message="tns:NR_Get_Network_Advertisers_For_ReportingHttpGetIn" />
+      <wsdl:output message="tns:NR_Get_Network_Advertisers_For_ReportingHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="NR_ISCI_Report">
+      <wsdl:input message="tns:NR_ISCI_ReportHttpGetIn" />
+      <wsdl:output message="tns:NR_ISCI_ReportHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="NA_ISCI_Report_by_ISCI">
+      <wsdl:input message="tns:NA_ISCI_Report_by_ISCIHttpGetIn" />
+      <wsdl:output message="tns:NA_ISCI_Report_by_ISCIHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStationOutage">
+      <wsdl:input message="tns:GetStationOutageHttpGetIn" />
+      <wsdl:output message="tns:GetStationOutageHttpGetOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="Service1HttpPost">
+    <wsdl:operation name="VerifyMe">
+      <wsdl:input message="tns:VerifyMeHttpPostIn" />
+      <wsdl:output message="tns:VerifyMeHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ShowMyIPAddress">
+      <wsdl:input message="tns:ShowMyIPAddressHttpPostIn" />
+      <wsdl:output message="tns:ShowMyIPAddressHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlaySnapshot">
+      <wsdl:input message="tns:GetAirPlaySnapshotHttpPostIn" />
+      <wsdl:output message="tns:GetAirPlaySnapshotHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlaySnapshotString">
+      <wsdl:input message="tns:GetAirPlaySnapshotStringHttpPostIn" />
+      <wsdl:output message="tns:GetAirPlaySnapshotStringHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequence">
+      <wsdl:input message="tns:GetAirPlayChangesAfterSequenceHttpPostIn" />
+      <wsdl:output message="tns:GetAirPlayChangesAfterSequenceHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequenceString">
+      <wsdl:input message="tns:GetAirPlayChangesAfterSequenceStringHttpPostIn" />
+      <wsdl:output message="tns:GetAirPlayChangesAfterSequenceStringHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequenceStringForTimePeriod">
+      <wsdl:input message="tns:GetAirPlayChangesAfterSequenceStringForTimePeriodHttpPostIn" />
+      <wsdl:output message="tns:GetAirPlayChangesAfterSequenceStringForTimePeriodHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAirPlay">
+      <wsdl:input message="tns:GetCreativeAirPlayHttpPostIn" />
+      <wsdl:output message="tns:GetCreativeAirPlayHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAirPlayString">
+      <wsdl:input message="tns:GetCreativeAirPlayStringHttpPostIn" />
+      <wsdl:output message="tns:GetCreativeAirPlayStringHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAircheckID">
+      <wsdl:input message="tns:GetCreativeAircheckIDHttpPostIn" />
+      <wsdl:output message="tns:GetCreativeAircheckIDHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMetaTitleIDChangesAfterSequence">
+      <wsdl:input message="tns:GetMetaTitleIDChangesAfterSequenceHttpPostIn" />
+      <wsdl:output message="tns:GetMetaTitleIDChangesAfterSequenceHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTitleAssignmentChangesAfterSequence">
+      <wsdl:input message="tns:GetTitleAssignmentChangesAfterSequenceHttpPostIn" />
+      <wsdl:output message="tns:GetTitleAssignmentChangesAfterSequenceHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAircheckCreativeID">
+      <wsdl:input message="tns:GetAircheckCreativeIDHttpPostIn" />
+      <wsdl:output message="tns:GetAircheckCreativeIDHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStationInfo">
+      <wsdl:input message="tns:GetStationInfoHttpPostIn" />
+      <wsdl:output message="tns:GetStationInfoHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedStations">
+      <wsdl:input message="tns:GetLicensedStationsHttpPostIn" />
+      <wsdl:output message="tns:GetLicensedStationsHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLatestCreativeIDs">
+      <wsdl:input message="tns:GetLatestCreativeIDsHttpPostIn" />
+      <wsdl:output message="tns:GetLatestCreativeIDsHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetNumberOfSequenceForClient">
+      <wsdl:input message="tns:GetNumberOfSequenceForClientHttpPostIn" />
+      <wsdl:output message="tns:GetNumberOfSequenceForClientHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRemainingNumberOfSequenceForClient">
+      <wsdl:input message="tns:GetRemainingNumberOfSequenceForClientHttpPostIn" />
+      <wsdl:output message="tns:GetRemainingNumberOfSequenceForClientHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="NR_Get_Network_Advertisers_For_Reporting">
+      <wsdl:input message="tns:NR_Get_Network_Advertisers_For_ReportingHttpPostIn" />
+      <wsdl:output message="tns:NR_Get_Network_Advertisers_For_ReportingHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="NR_ISCI_Report">
+      <wsdl:input message="tns:NR_ISCI_ReportHttpPostIn" />
+      <wsdl:output message="tns:NR_ISCI_ReportHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="NA_ISCI_Report_by_ISCI">
+      <wsdl:input message="tns:NA_ISCI_Report_by_ISCIHttpPostIn" />
+      <wsdl:output message="tns:NA_ISCI_Report_by_ISCIHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStationOutage">
+      <wsdl:input message="tns:GetStationOutageHttpPostIn" />
+      <wsdl:output message="tns:GetStationOutageHttpPostOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="Service1Soap" type="tns:Service1Soap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="VerifyMe">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/VerifyMe" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEncryptedCodeWithPadding">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetEncryptedCodeWithPadding" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEncryptedCode">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetEncryptedCode" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEncryptedCodeWithPadding2">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetEncryptedCodeWithPadding2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ShowMyIPAddress">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/ShowMyIPAddress" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMediaServer">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetMediaServer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlaySnapshot">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetAirPlaySnapshot" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlaySnapshotString">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetAirPlaySnapshotString" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequence">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetAirPlayChangesAfterSequence" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequenceString">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetAirPlayChangesAfterSequenceString" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequenceStringForTimePeriod">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetAirPlayChangesAfterSequenceStringForTimePeriod" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAirPlay">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetCreativeAirPlay" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAirPlayString">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetCreativeAirPlayString" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAircheckID">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetCreativeAircheckID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMetaTitleIDChangesAfterSequence">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetMetaTitleIDChangesAfterSequence" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTitleAssignmentChangesAfterSequence">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetTitleAssignmentChangesAfterSequence" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAircheckCreativeID">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetAircheckCreativeID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStationInfo">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetStationInfo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedStations">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetLicensedStations" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLatestCreativeIDs">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetLatestCreativeIDs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetNumberOfSequenceForClient">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetNumberOfSequenceForClient" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRemainingNumberOfSequenceForClient">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetRemainingNumberOfSequenceForClient" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NR_Get_Network_Advertisers_For_Reporting">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/NR_Get_Network_Advertisers_For_Reporting" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NR_ISCI_Report">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/NR_ISCI_Report" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NA_ISCI_Report_by_ISCI">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/NA_ISCI_Report_by_ISCI" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStationOutage">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetStationOutage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="Service1Soap12" type="tns:Service1Soap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="VerifyMe">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/VerifyMe" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEncryptedCodeWithPadding">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetEncryptedCodeWithPadding" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEncryptedCode">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetEncryptedCode" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEncryptedCodeWithPadding2">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetEncryptedCodeWithPadding2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ShowMyIPAddress">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/ShowMyIPAddress" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMediaServer">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetMediaServer" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlaySnapshot">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetAirPlaySnapshot" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlaySnapshotString">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetAirPlaySnapshotString" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequence">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetAirPlayChangesAfterSequence" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequenceString">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetAirPlayChangesAfterSequenceString" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequenceStringForTimePeriod">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetAirPlayChangesAfterSequenceStringForTimePeriod" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAirPlay">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetCreativeAirPlay" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAirPlayString">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetCreativeAirPlayString" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAircheckID">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetCreativeAircheckID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMetaTitleIDChangesAfterSequence">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetMetaTitleIDChangesAfterSequence" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTitleAssignmentChangesAfterSequence">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetTitleAssignmentChangesAfterSequence" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAircheckCreativeID">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetAircheckCreativeID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStationInfo">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetStationInfo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedStations">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetLicensedStations" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLatestCreativeIDs">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetLatestCreativeIDs" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetNumberOfSequenceForClient">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetNumberOfSequenceForClient" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRemainingNumberOfSequenceForClient">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetRemainingNumberOfSequenceForClient" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NR_Get_Network_Advertisers_For_Reporting">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/NR_Get_Network_Advertisers_For_Reporting" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NR_ISCI_Report">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/NR_ISCI_Report" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NA_ISCI_Report_by_ISCI">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/NA_ISCI_Report_by_ISCI" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStationOutage">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetStationOutage" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="Service1HttpGet" type="tns:Service1HttpGet">
+    <http:binding verb="GET" />
+    <wsdl:operation name="VerifyMe">
+      <http:operation location="/VerifyMe" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ShowMyIPAddress">
+      <http:operation location="/ShowMyIPAddress" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlaySnapshot">
+      <http:operation location="/GetAirPlaySnapshot" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlaySnapshotString">
+      <http:operation location="/GetAirPlaySnapshotString" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequence">
+      <http:operation location="/GetAirPlayChangesAfterSequence" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequenceString">
+      <http:operation location="/GetAirPlayChangesAfterSequenceString" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequenceStringForTimePeriod">
+      <http:operation location="/GetAirPlayChangesAfterSequenceStringForTimePeriod" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAirPlay">
+      <http:operation location="/GetCreativeAirPlay" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAirPlayString">
+      <http:operation location="/GetCreativeAirPlayString" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAircheckID">
+      <http:operation location="/GetCreativeAircheckID" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMetaTitleIDChangesAfterSequence">
+      <http:operation location="/GetMetaTitleIDChangesAfterSequence" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTitleAssignmentChangesAfterSequence">
+      <http:operation location="/GetTitleAssignmentChangesAfterSequence" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAircheckCreativeID">
+      <http:operation location="/GetAircheckCreativeID" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStationInfo">
+      <http:operation location="/GetStationInfo" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedStations">
+      <http:operation location="/GetLicensedStations" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLatestCreativeIDs">
+      <http:operation location="/GetLatestCreativeIDs" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetNumberOfSequenceForClient">
+      <http:operation location="/GetNumberOfSequenceForClient" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRemainingNumberOfSequenceForClient">
+      <http:operation location="/GetRemainingNumberOfSequenceForClient" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NR_Get_Network_Advertisers_For_Reporting">
+      <http:operation location="/NR_Get_Network_Advertisers_For_Reporting" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NR_ISCI_Report">
+      <http:operation location="/NR_ISCI_Report" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NA_ISCI_Report_by_ISCI">
+      <http:operation location="/NA_ISCI_Report_by_ISCI" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStationOutage">
+      <http:operation location="/GetStationOutage" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="Service1HttpPost" type="tns:Service1HttpPost">
+    <http:binding verb="POST" />
+    <wsdl:operation name="VerifyMe">
+      <http:operation location="/VerifyMe" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ShowMyIPAddress">
+      <http:operation location="/ShowMyIPAddress" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlaySnapshot">
+      <http:operation location="/GetAirPlaySnapshot" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlaySnapshotString">
+      <http:operation location="/GetAirPlaySnapshotString" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequence">
+      <http:operation location="/GetAirPlayChangesAfterSequence" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequenceString">
+      <http:operation location="/GetAirPlayChangesAfterSequenceString" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAirPlayChangesAfterSequenceStringForTimePeriod">
+      <http:operation location="/GetAirPlayChangesAfterSequenceStringForTimePeriod" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAirPlay">
+      <http:operation location="/GetCreativeAirPlay" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAirPlayString">
+      <http:operation location="/GetCreativeAirPlayString" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCreativeAircheckID">
+      <http:operation location="/GetCreativeAircheckID" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMetaTitleIDChangesAfterSequence">
+      <http:operation location="/GetMetaTitleIDChangesAfterSequence" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTitleAssignmentChangesAfterSequence">
+      <http:operation location="/GetTitleAssignmentChangesAfterSequence" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAircheckCreativeID">
+      <http:operation location="/GetAircheckCreativeID" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStationInfo">
+      <http:operation location="/GetStationInfo" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedStations">
+      <http:operation location="/GetLicensedStations" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLatestCreativeIDs">
+      <http:operation location="/GetLatestCreativeIDs" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetNumberOfSequenceForClient">
+      <http:operation location="/GetNumberOfSequenceForClient" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRemainingNumberOfSequenceForClient">
+      <http:operation location="/GetRemainingNumberOfSequenceForClient" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NR_Get_Network_Advertisers_For_Reporting">
+      <http:operation location="/NR_Get_Network_Advertisers_For_Reporting" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NR_ISCI_Report">
+      <http:operation location="/NR_ISCI_Report" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NA_ISCI_Report_by_ISCI">
+      <http:operation location="/NA_ISCI_Report_by_ISCI" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStationOutage">
+      <http:operation location="/GetStationOutage" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Service1">
+    <wsdl:port name="Service1Soap" binding="tns:Service1Soap">
+      <soap:address location="https://data.mediamonitors.com/mmwebservices/service1.asmx" />
+    </wsdl:port>
+    <wsdl:port name="Service1Soap12" binding="tns:Service1Soap12">
+      <soap12:address location="https://data.mediamonitors.com/mmwebservices/service1.asmx" />
+    </wsdl:port>
+    <wsdl:port name="Service1HttpGet" binding="tns:Service1HttpGet">
+      <http:address location="https://data.mediamonitors.com/mmwebservices/service1.asmx" />
+    </wsdl:port>
+    <wsdl:port name="Service1HttpPost" binding="tns:Service1HttpPost">
+      <http:address location="https://data.mediamonitors.com/mmwebservices/service1.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

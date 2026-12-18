@@ -1,0 +1,911 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{0D9C5F98-9463-4EA6-AFB8-08965B349720}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CMM</RootNamespace>
+    <AssemblyName>CMM</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseWinFormsOutOfProcDesigner>True</UseWinFormsOutOfProcDesigner>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseWinFormsOutOfProcDesigner>True</UseWinFormsOutOfProcDesigner>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <LangVersion>9.0</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MathNet.Iridium">
+      <HintPath>..\..\Websites\intranet.criticalmassmedia.com\bin\MathNet.Iridium.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="OpenSearch.Net">
+      <HintPath>..\..\Transcripts\src\TranscriptDump\bin\Release\net10.0\OpenSearch.Net.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenSearch.Net.Auth.AwsSigV4">
+      <HintPath>..\..\Transcripts\src\TranscriptDump\bin\Release\net10.0\OpenSearch.Net.Auth.AwsSigV4.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Http">
+      <HintPath>..\..\Websites\intranet.criticalmassmedia.com\bin\System.Web.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="cmm-duplicate.cs" />
+    <Compile Include="ratings-lab.cs" />
+    <Compile Include="time.cs" />
+    <Compile Include="nielsen-station-market.cs" />
+    <Compile Include="survey-bengal-conversion-NEW.cs" />
+    <Compile Include="survey-bengal-master-question-param-NEW.cs" />
+    <Compile Include="survey-bengal-master-question-keyword-NEW.cs" />
+    <Compile Include="survey-bengal-master-question-category-NEW.cs" />
+    <Compile Include="survey-bengal-master-option-keyword-NEW.cs" />
+    <Compile Include="survey-bengal-master-option-category-NEW.cs" />
+    <Compile Include="survey-bengal-master-option-NEW.cs" />
+    <Compile Include="survey-bengal-master-category-NEW.cs" />
+    <Compile Include="survey-bengal-builder-filter-option-param-NEW.cs" />
+    <Compile Include="survey-bengal-builder-filter-option-NEW.cs" />
+    <Compile Include="survey-bengal-builder-question-quota-group-NEW.cs" />
+    <Compile Include="survey-bengal-builder-question-quota-NEW.cs" />
+    <Compile Include="survey-bengal-builder-question-param-NEW.cs" />
+    <Compile Include="survey-bengal-master-response-group-option-NEW.cs" />
+    <Compile Include="survey-bengal-user-data-verbatim-NEW.cs" />
+    <Compile Include="survey-bengal-user-data-NEW.cs" />
+    <Compile Include="survey-bengal-user-NEW.cs" />
+    <Compile Include="C5i.cs" />
+    <Compile Include="tally-data-logs.cs" />
+    <Compile Include="transcripts.cs" />
+    <Compile Include="survey-bengal-unsubscribe.cs" />
+    <Compile Include="triton-digital-monthly-cume-by-show-by-station.cs" />
+    <Compile Include="triton-digital-monthly-cume-by-show.cs" />
+    <Compile Include="verisoul.cs" />
+    <Compile Include="_survey-bengal-master-response-option-NEW.cs" />
+    <Compile Include="survey-bengal-builder-question-NEW.cs" />
+    <Compile Include="survey-bengal-master-response-group-NEW.cs" />
+    <Compile Include="_survey-bengal-master-question-type-option-NEW.cs" />
+    <Compile Include="survey-bengal-master-question-NEW.cs" />
+    <Compile Include="survey-bengal-master-question-type-NEW.cs" />
+    <Compile Include="survey-bengal-disposition-code-NEW.cs" />
+    <Compile Include="act-one-format.cs" />
+    <Compile Include="act-one-market.cs" />
+    <Compile Include="admin-html-conversion.cs" />
+    <Compile Include="admin-fonts.cs" />
+    <Compile Include="admin-website-new.cs" />
+    <Compile Include="admin-table.cs" />
+    <Compile Include="admin-document-style.cs" />
+    <Compile Include="admin-color.cs" />
+    <Compile Include="admin-data-type.cs" />
+    <Compile Include="admin-document.cs" />
+    <Compile Include="admin-field-type.cs" />
+    <Compile Include="admin-field.cs" />
+    <Compile Include="admin-pages.cs" />
+    <Compile Include="admin-stored-procedure.cs" />
+    <Compile Include="admin-sql-server.cs" />
+    <Compile Include="aqh-growth-chart-market.cs" />
+    <Compile Include="quarter-hour-by-quarter-hour-diary-report.cs" />
+    <Compile Include="daypart-contribution-diary-report.cs" />
+    <Compile Include="demo-breakout-diary-report.cs" />
+    <Compile Include="dial-format-summary.cs" />
+    <Compile Include="iheart-trends-custom-report.cs" />
+    <Compile Include="market-trends-report.cs" />
+    <Compile Include="nielsen-calendar-diary.cs" />
+    <Compile Include="personnel-custom-sales-order-widget.cs" />
+    <Compile Include="custom-sales-order.cs" />
+    <Compile Include="email-product-type.cs" />
+    <Compile Include="email-template-verbiage.cs" />
+    <Compile Include="format-master.cs" />
+    <Compile Include="global-settings.cs" />
+    <Compile Include="gselector-specific-policy.cs" />
+    <Compile Include="iheart-trends-format-rollup.cs" />
+    <Compile Include="month-day.cs" />
+    <Compile Include="quota-group.cs" />
+    <Compile Include="nielsen-ebook.cs" />
+    <Compile Include="record-label-group.cs" />
+    <Compile Include="artist.cs" />
+    <Compile Include="event-measurement-calendar.cs" />
+    <Compile Include="tally-book-summary-data.cs" />
+    <Compile Include="tableau-feedback-request.cs" />
+    <Compile Include="widget.cs" />
+    <Compile Include="airplay-log-report.cs" />
+    <Compile Include="alert.cs" />
+    <Compile Include="amazon.cs" />
+    <Compile Include="analyst-bad-song.cs" />
+    <Compile Include="analyst.cs" />
+    <Compile Include="analyze-data.cs" />
+    <Compile Include="at-a-glance-report.cs" />
+    <Compile Include="AverageSpinsPerHour.cs" />
+    <Compile Include="cmm-csv.cs" />
+    <Compile Include="celebration.cs" />
+    <Compile Include="text-alignment.cs" />
+    <Compile Include="grape-city-control.cs" />
+    <Compile Include="genre-analysis-automation-report.cs" />
+    <Compile Include="iac-data-change-log.cs" />
+    <Compile Include="iheart-trends-report-request-type.cs" />
+    <Compile Include="similar-station.cs" />
+    <Compile Include="to-from-report.cs" />
+    <Compile Include="genre-analysis-automation-report-tracker.cs" />
+    <Compile Include="genre-analysis-report-date-option.cs" />
+    <Compile Include="gselector-server-station-database.cs" />
+    <Compile Include="iac-data.cs" />
+    <Compile Include="iac-market-data-tracker.cs" />
+    <Compile Include="iac-report-option.cs" />
+    <Compile Include="iac-user-level-data.cs" />
+    <Compile Include="quick-view.cs" />
+    <Compile Include="sports-team.cs" />
+    <Compile Include="sports-league.cs" />
+    <Compile Include="market-region.cs" />
+    <Compile Include="research-analyst-report-widget.cs" />
+    <Compile Include="research-analyst-widget.cs" />
+    <Compile Include="survey-builder.cs" />
+    <Compile Include="tally-demo-standard-iac.cs" />
+    <Compile Include="tally-estimate-definition-format.cs" />
+    <Compile Include="genre-analysis-report-date.cs" />
+    <Compile Include="ratings-email-alert-type.cs" />
+    <Compile Include="trouble-ticket-system-station.cs" />
+    <Compile Include="trouble-ticket-system-issue.cs" />
+    <Compile Include="trouble-ticket-system-type.cs" />
+    <Compile Include="validate-report.cs" />
+    <Compile Include="monthly-car-report.cs" />
+    <Compile Include="early-warning.cs" />
+    <Compile Include="tlr-streaming-tool.cs" />
+    <Compile Include="Web References\com.criticalmassmedia.core\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\com.mediamonitors.dataMScore\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\com.mediamonitors.data\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="cmm-word.cs" />
+    <Compile Include="your-ratings-reports.cs" />
+    <Compile Include="artist-testing-report.cs" />
+    <Compile Include="ascribe.cs" />
+    <Compile Include="audience-definition.cs" />
+    <Compile Include="audit.cs" />
+    <Compile Include="bia-market.cs" />
+    <Compile Include="bin-meter-report.cs" />
+    <Compile Include="breakouts.cs" />
+    <Compile Include="calendar-of-deliverables.cs" />
+    <Compile Include="calendar-of-events.cs" />
+    <Compile Include="callout-calendar.cs" />
+    <Compile Include="callout-montage.cs" />
+    <Compile Include="callout-omt-comparison-tracker.cs" />
+    <Compile Include="callout-screen.cs" />
+    <Compile Include="change-log.cs" />
+    <Compile Include="chart-type.cs" />
+    <Compile Include="clean-up.cs" />
+    <Compile Include="connect-app-permissions.cs" />
+    <Compile Include="connect-app-permissions-2027.cs" />
+    <Compile Include="connect-permissions.cs" />
+    <Compile Include="connect-single-file-report.cs" />
+    <Compile Include="connect.cs" />
+    <Compile Include="consolidated-callout.cs" />
+    <Compile Include="consolidated-omt.cs" />
+    <Compile Include="consolidated-processing.cs" />
+    <Compile Include="consolidated-report.cs" />
+    <Compile Include="content-management-system.cs" />
+    <Compile Include="cookies.cs" />
+    <Compile Include="core.cs" />
+    <Compile Include="cornerstone.cs" />
+    <Compile Include="county.cs" />
+    <Compile Include="creative-testing-submission.cs" />
+    <Compile Include="criticalmassmedia-app.cs" />
+    <Compile Include="cume-density.cs" />
+    <Compile Include="custom-parameters.cs" />
+    <Compile Include="custom-report.cs" />
+    <Compile Include="sales-order-widget.cs" />
+    <Compile Include="database.cs" />
+    <Compile Include="datatable.cs" />
+    <Compile Include="day-of-week.cs" />
+    <Compile Include="daypart.cs" />
+    <Compile Include="demo-daypart-report.cs" />
+    <Compile Include="Denis.cs" />
+    <Compile Include="dial-project.cs" />
+    <Compile Include="dion.cs" />
+    <Compile Include="dispositioncode.cs" />
+    <Compile Include="drop-file.cs" />
+    <Compile Include="dropdown-data.cs" />
+    <Compile Include="early-indicator-program-survey.cs" />
+    <Compile Include="email-bulk-send.cs" />
+    <Compile Include="email-log-user.cs" />
+    <Compile Include="email-requests.cs" />
+    <Compile Include="email-schedule-log.cs" />
+    <Compile Include="email-template.cs" />
+    <Compile Include="iac-trend-report.cs" />
+    <Compile Include="iheart-trends-single-file-report.cs" />
+    <Compile Include="local-digital-goals-report.cs" />
+    <Compile Include="mediabase-spins-to-date-station.cs" />
+    <Compile Include="mixer-power-sheet.cs" />
+    <Compile Include="nielsen-ppm-at-station-list.cs" />
+    <Compile Include="aqh-growth-chart-station.cs" />
+    <Compile Include="iheart-trends-market-report.cs" />
+    <Compile Include="preset-by-station-report.cs" />
+    <Compile Include="project-tracker.cs" />
+    <Compile Include="panel-turnover-reports.cs" />
+    <Compile Include="tally-report-special-option.cs" />
+    <Compile Include="tiny-url.cs" />
+    <Compile Include="email.cs" />
+    <Compile Include="email-log.cs" />
+    <Compile Include="error.cs" />
+    <Compile Include="cmm-excel.cs" />
+    <Compile Include="architecture-xray.cs" />
+    <Compile Include="exposure-report-web.cs" />
+    <Compile Include="exposure-reports.cs" />
+    <Compile Include="file-download-log.cs" />
+    <Compile Include="filters.cs" />
+    <Compile Include="first-test-date-score-spin.cs" />
+    <Compile Include="focus-group-platform.cs" />
+    <Compile Include="bia-format.cs" />
+    <Compile Include="format-alternate.cs" />
+    <Compile Include="format-center-points.cs" />
+    <Compile Include="format.cs" />
+    <Compile Include="framework.cs" />
+    <Compile Include="frequency-run.cs" />
+    <Compile Include="ftp.cs" />
+    <Compile Include="functions.cs" />
+    <Compile Include="genre-analyis-report.cs" />
+    <Compile Include="genre-analysis-report-era.cs" />
+    <Compile Include="genre-analysis-report-group-station.cs" />
+    <Compile Include="genre-analysis-report-group.cs" />
+    <Compile Include="genre-broad.cs" />
+    <Compile Include="genre.cs" />
+    <Compile Include="global.cs" />
+    <Compile Include="glyphicon.cs" />
+    <Compile Include="gselector-coding.cs" />
+    <Compile Include="gselector-scheduler-log.cs" />
+    <Compile Include="gselector-server-database.cs" />
+    <Compile Include="selector-sync.cs" />
+    <Compile Include="iheart-trends-report-request.cs" />
+    <Compile Include="iheart-trends-report-sub-type.cs" />
+    <Compile Include="iheart-trends-report-type.cs" />
+    <Compile Include="iheart-trends.cs" />
+    <Compile Include="line-cms.cs" />
+    <Compile Include="market-division.cs" />
+    <Compile Include="market-highlight-report.cs" />
+    <Compile Include="nielsen-bot.cs" />
+    <Compile Include="file-processing.cs" />
+    <Compile Include="nielsen-market-report-list.cs" />
+    <Compile Include="ppm-occasions.cs" />
+    <Compile Include="ratings-dashboard-summary.cs" />
+    <Compile Include="ratings-dashboards.cs" />
+    <Compile Include="report-tracker-log.cs" />
+    <Compile Include="researchfm-2023.cs" />
+    <Compile Include="survey-style.cs" />
+    <Compile Include="tally-book-data.cs" />
+    <Compile Include="tally-book-ethnic.cs" />
+    <Compile Include="tally-report-group-chart.cs" />
+    <Compile Include="tally-season.cs" />
+    <Compile Include="triton-core-report.cs" />
+    <Compile Include="triton-station-monthly.cs" />
+    <Compile Include="triton-talent-monthly.cs" />
+    <Compile Include="triton-weekly-digital-report.cs" />
+    <Compile Include="trouble-ticket-followup.cs" />
+    <Compile Include="trouble-ticket-system-attachment.cs" />
+    <Compile Include="trouble-ticket-system-email.cs" />
+    <Compile Include="trouble-ticket-system.cs" />
+    <Compile Include="gselector-web-services.cs" />
+    <Compile Include="gselector.cs" />
+    <Compile Include="hashcode.cs" />
+    <Compile Include="heat-map.cs" />
+    <Compile Include="high-pop-date-hit.cs" />
+    <Compile Include="hook-alert-email.cs" />
+    <Compile Include="hook-exchange.cs" />
+    <Compile Include="hook-list.cs" />
+    <Compile Include="iac-mashup.cs" />
+    <Compile Include="iac-report.cs" />
+    <Compile Include="iheart-media-format.cs" />
+    <Compile Include="iheart-media-market.cs" />
+    <Compile Include="latest-station-update.cs" />
+    <Compile Include="iheartmedia-programming-type.cs" />
+    <Compile Include="job-title.cs" />
+    <Compile Include="json.cs" />
+    <Compile Include="knowledge-base-image.cs" />
+    <Compile Include="kicks-and-kisses-report.cs" />
+    <Compile Include="knowledge-base.cs" />
+    <Compile Include="label-song-history-report.cs" />
+    <Compile Include="label-song-history.cs" />
+    <Compile Include="links.cs" />
+    <Compile Include="list.cs" />
+    <Compile Include="local-perceptual-submission.cs" />
+    <Compile Include="log.cs" />
+    <Compile Include="marc-reports.cs" />
+    <Compile Include="market.cs" />
+    <Compile Include="nielsen-calendar.cs" />
+    <Compile Include="nielsen-format-alternate-name.cs" />
+    <Compile Include="mediabase-market-alternate.cs" />
+    <Compile Include="mediabase-market.cs" />
+    <Compile Include="music-lab-pre-testing.cs" />
+    <Compile Include="music-point.cs" />
+    <Compile Include="nielsen-early-monitor-predictor.cs" />
+    <Compile Include="nielsen-owner.cs" />
+    <Compile Include="nielsen-station.cs" />
+    <Compile Include="nielsen-summary-reports.cs" />
+    <Compile Include="nielsen-tshirt.cs" />
+    <Compile Include="personnel-alternate-name.cs" />
+    <Compile Include="media-monitor-log.cs" />
+    <Compile Include="media-monitor-meters.cs" />
+    <Compile Include="media-monitor-station.cs" />
+    <Compile Include="media-monitors-webservice.cs" />
+    <Compile Include="media.cs" />
+    <Compile Include="mediabase-airplaylogs.cs" />
+    <Compile Include="mediabase-chart-rank.cs" />
+    <Compile Include="mediabase-song-spin-report.cs" />
+    <Compile Include="mediabase-webservice.cs" />
+    <Compile Include="mediabase.cs" />
+    <Compile Include="messages.cs" />
+    <Compile Include="moderator-notes.cs" />
+    <Compile Include="mscore-webservice.cs" />
+    <Compile Include="music-lab.cs" />
+    <Compile Include="music-meeting-survey.cs" />
+    <Compile Include="my-station.cs" />
+    <Compile Include="my-intranet.cs" />
+    <Compile Include="national-music.cs" />
+    <Compile Include="nielsen-cpr.cs" />
+    <Compile Include="nielsen-insight-reports.cs" />
+    <Compile Include="netbase-social-media.cs" />
+    <Compile Include="new-hook-approval.cs" />
+    <Compile Include="media-monitor-format.cs" />
+    <Compile Include="nielsen-format.cs" />
+    <Compile Include="media-monitor-market.cs" />
+    <Compile Include="nielsen-diary-type.cs" />
+    <Compile Include="nielsen-market.cs" />
+    <Compile Include="nielsen-weekly-aqh-book.cs" />
+    <Compile Include="nielsen-weekly-aqh.cs" />
+    <Compile Include="npg-toolkit.cs" />
+    <Compile Include="observer.cs" />
+    <Compile Include="omt-checklist.cs" />
+    <Compile Include="omt-sort-sheet.cs" />
+    <Compile Include="omt-sort-category.cs" />
+    <Compile Include="omt-submission.cs" />
+    <Compile Include="our-products.cs" />
+    <Compile Include="owner.cs" />
+    <Compile Include="cmm-pdf.cs" />
+    <Compile Include="personality-show.cs" />
+    <Compile Include="personnel.cs" />
+    <Compile Include="PolynomialRegression.cs" />
+    <Compile Include="portal.cs" />
+    <Compile Include="presentation.cs" />
+    <Compile Include="priority-level.cs" />
+    <Compile Include="probability_data.cs" />
+    <Compile Include="processes.cs" />
+    <Compile Include="project-type.cs" />
+    <Compile Include="project.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="push-consolidated-report.cs" />
+    <Compile Include="push-notification.cs" />
+    <Compile Include="qh-chart-builder.cs" />
+    <Compile Include="quarterly-pull.cs" />
+    <Compile Include="quick-data-pull.cs" />
+    <Compile Include="quintile.cs" />
+    <Compile Include="quota.cs" />
+    <Compile Include="ratings-builder-reports.cs" />
+    <Compile Include="raw-data.cs" />
+    <Compile Include="record-label.cs" />
+    <Compile Include="report-status.cs" />
+    <Compile Include="report.cs" />
+    <Compile Include="request-permissions.cs" />
+    <Compile Include="research-analyst.cs" />
+    <Compile Include="reach-and-frequency.cs" />
+    <Compile Include="research-mashup.cs" />
+    <Compile Include="researchfm.cs" />
+    <Compile Include="research-questions.cs" />
+    <Compile Include="response-list.cs" />
+    <Compile Include="rotation-tracker.cs" />
+    <Compile Include="salesorder.cs" />
+    <Compile Include="screen-name.cs" />
+    <Compile Include="screen.cs" />
+    <Compile Include="side-by-side-log.cs" />
+    <Compile Include="social-dashboard.cs" />
+    <Compile Include="social-media-accounts.cs" />
+    <Compile Include="social-media-request-log.cs" />
+    <Compile Include="song-averaging.cs" />
+    <Compile Include="song-category.cs" />
+    <Compile Include="song-genre-tempo.cs" />
+    <Compile Include="song-history.cs" />
+    <Compile Include="song-rotation-tracker.cs" />
+    <Compile Include="song-spin-processing.cs" />
+    <Compile Include="song-station-gselector.cs" />
+    <Compile Include="song.cs" />
+    <Compile Include="songs-to-be-added-request-survey.cs" />
+    <Compile Include="sound-code.cs" />
+    <Compile Include="spincount-daypart.cs" />
+    <Compile Include="spins-to-excel.cs" />
+    <Compile Include="staff-schedule.cs" />
+    <Compile Include="station-clock-arch-log.cs" />
+    <Compile Include="station-compeitor.cs" />
+    <Compile Include="station-monitor-dashboard.cs" />
+    <Compile Include="station-monitor-group-question.cs" />
+    <Compile Include="station-monitor-submission-follow-up.cs" />
+    <Compile Include="station-monitor-submission.cs" />
+    <Compile Include="station-monitor-template.cs" />
+    <Compile Include="station-monitor-type.cs" />
+    <Compile Include="station-monitor-xml.cs" />
+    <Compile Include="station-review.cs" />
+    <Compile Include="station-spoke-scale.cs" />
+    <Compile Include="station.cs" />
+    <Compile Include="station-monitor-report.cs" />
+    <Compile Include="action-plans.cs" />
+    <Compile Include="stylesheets.cs" />
+    <Compile Include="superbowl-square.cs" />
+    <Compile Include="survey-branding.cs" />
+    <Compile Include="survey-market.cs" />
+    <Compile Include="survey-panel.cs" />
+    <Compile Include="survey-post-user-tag.cs" />
+    <Compile Include="survey-post.cs" />
+    <Compile Include="survey-question-group.cs" />
+    <Compile Include="survey-question-market.cs" />
+    <Compile Include="survey-question-type.cs" />
+    <Compile Include="survey-question.cs" />
+    <Compile Include="survey-room.cs" />
+    <Compile Include="survey-user-message.cs" />
+    <Compile Include="taa-score.cs" />
+    <Compile Include="talent-gps-submission.cs" />
+    <Compile Include="talent-renewal-submission.cs" />
+    <Compile Include="talent-show-designation.cs" />
+    <Compile Include="talent-show-schedule.cs" />
+    <Compile Include="talent-show.cs" />
+    <Compile Include="tally-attribute-descriptor-option.cs" />
+    <Compile Include="tally-attribute-descriptor.cs" />
+    <Compile Include="tally-audit.cs" />
+    <Compile Include="tally-book-attribute-descriptor-option.cs" />
+    <Compile Include="tally-book.cs" />
+    <Compile Include="tally-column-standard.cs" />
+    <Compile Include="tally-ppm-weekly-reports.cs" />
+    <Compile Include="tally-report-group-book.cs" />
+    <Compile Include="tally-demo-standard-group.cs" />
+    <Compile Include="tally-market-group.cs" />
+    <Compile Include="tally-owner-group.cs" />
+    <Compile Include="tally-report-group.cs" />
+    <Compile Include="tally-report-send-to.cs" />
+    <Compile Include="tally-report.cs" />
+    <Compile Include="tally-demo-standard.cs" />
+    <Compile Include="tally-station-group.cs" />
+    <Compile Include="tally-data.cs" />
+    <Compile Include="tally-daypart-standard.cs" />
+    <Compile Include="tally-estimate-definition.cs" />
+    <Compile Include="tally-estimate.cs" />
+    <Compile Include="tally-ethinc.cs" />
+    <Compile Include="tally-month-year.cs" />
+    <Compile Include="tally-quarter.cs" />
+    <Compile Include="tally-report-data.cs" />
+    <Compile Include="tally.cs" />
+    <Compile Include="tapscan-format.cs" />
+    <Compile Include="tapscan-market.cs" />
+    <Compile Include="tempo.cs" />
+    <Compile Include="test-data.cs" />
+    <Compile Include="timezone.cs" />
+    <Compile Include="triton-talent-monthly-complete.cs" />
+    <Compile Include="triton-digital-log.cs" />
+    <Compile Include="triton-station-yoy.cs" />
+    <Compile Include="triton-format.cs" />
+    <Compile Include="triton-market.cs" />
+    <Compile Include="tune-out.cs" />
+    <Compile Include="usersurvey-usertag.cs" />
+    <Compile Include="usersurvey.cs" />
+    <Compile Include="vendor.cs" />
+    <Compile Include="voice-track-report.cs" />
+    <Compile Include="weekly-research-tracker.cs" />
+    <Compile Include="word-list.cs" />
+    <Compile Include="verbatim.cs" />
+    <Compile Include="walkthrough.cs" />
+    <Compile Include="Web References\com.criticalmassmedia.cornerstone\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\com.criticalmassmedia.dev\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\com.hookexchange\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\com.mediabase.dataservice1\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\TallyService\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\GSelectorCodingWebService\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="website-type.cs" />
+    <Compile Include="word-cloud.cs" />
+    <Compile Include="workflow.cs" />
+    <Compile Include="worksheet-3m.cs" />
+    <Compile Include="year.cs" />
+    <Compile Include="zap-report.cs" />
+    <Compile Include="zipcode.cs" />
+    <Compile Include="era-type.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="AWSSDK.S3">
+      <Version>4.0.102.1</Version>
+    </PackageReference>
+    <PackageReference Include="Azure.Identity">
+      <Version>1.21.0</Version>
+    </PackageReference>
+    <PackageReference Include="DocumentFormat.OpenXml">
+      <Version>3.5.1</Version>
+    </PackageReference>
+    <PackageReference Include="DocumentFormat.OpenXml.Framework">
+      <Version>3.5.1</Version>
+    </PackageReference>
+    <PackageReference Include="DS.Documents.Excel">
+      <Version>9.1.5</Version>
+    </PackageReference>
+    <PackageReference Include="DS.Documents.Imaging.Windows">
+      <Version>9.1.4</Version>
+    </PackageReference>
+    <PackageReference Include="DS.Documents.Pdf">
+      <Version>9.1.4</Version>
+    </PackageReference>
+    <PackageReference Include="DS.Documents.Word">
+      <Version>9.1.4</Version>
+    </PackageReference>
+    <PackageReference Include="FluentFTP">
+      <Version>54.2.0</Version>
+    </PackageReference>
+    <PackageReference Include="GrapeCity.Documents.DX.Windows">
+      <Version>7.2.3</Version>
+    </PackageReference>
+    <PackageReference Include="Json.Net">
+      <Version>1.0.33</Version>
+    </PackageReference>
+    <PackageReference Include="MathNet.Numerics">
+      <Version>5.0.0</Version>
+    </PackageReference>
+    <PackageReference Include="MediaMonitors.Transcripts">
+      <Version>2.0.0</Version>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions">
+      <Version>10.0.11</Version>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Graph">
+      <Version>6.5.0</Version>
+    </PackageReference>
+    <PackageReference Include="NETStandard.Library">
+      <Version>2.0.3</Version>
+    </PackageReference>
+    <PackageReference Include="Newtonsoft.Json">
+      <Version>13.0.4</Version>
+    </PackageReference>
+    <PackageReference Include="SSH.NET">
+      <Version>2026.0.0</Version>
+    </PackageReference>
+    <PackageReference Include="System.Configuration.ConfigurationManager">
+      <Version>10.0.11</Version>
+    </PackageReference>
+    <PackageReference Include="System.DirectoryServices">
+      <Version>10.0.11</Version>
+    </PackageReference>
+    <PackageReference Include="System.DirectoryServices.AccountManagement">
+      <Version>10.0.11</Version>
+    </PackageReference>
+    <PackageReference Include="System.Drawing.Common">
+      <Version>10.0.11</Version>
+    </PackageReference>
+    <PackageReference Include="System.IO">
+      <Version>4.3.0</Version>
+    </PackageReference>
+    <PackageReference Include="System.IO.Compression">
+      <Version>4.3.0</Version>
+    </PackageReference>
+    <PackageReference Include="System.IO.Compression.ZipFile">
+      <Version>4.3.0</Version>
+    </PackageReference>
+    <PackageReference Include="System.Memory">
+      <Version>4.6.3</Version>
+    </PackageReference>
+    <PackageReference Include="System.Net.Http">
+      <Version>4.3.4</Version>
+    </PackageReference>
+    <PackageReference Include="System.Runtime">
+      <Version>4.3.1</Version>
+    </PackageReference>
+    <PackageReference Include="System.Runtime.CompilerServices.Unsafe">
+      <Version>6.1.2</Version>
+    </PackageReference>
+    <PackageReference Include="System.Runtime.Serialization.Json">
+      <Version>4.3.0</Version>
+    </PackageReference>
+    <PackageReference Include="System.ServiceModel.Web">
+      <Version>1.0.0</Version>
+    </PackageReference>
+    <PackageReference Include="System.Text.Json">
+      <Version>10.0.11</Version>
+    </PackageReference>
+    <PackageReference Include="System.ValueTuple">
+      <Version>4.6.2</Version>
+    </PackageReference>
+    <PackageReference Include="WordCloudSharp">
+      <Version>1.1.0</Version>
+    </PackageReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="http://10.85.56.221/gsimportexportservice/gsimportexportservice.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\GSelectorCodingWebService\</RelPath>
+      <UpdateFromURL>http://10.85.56.221/gsimportexportservice/gsimportexportservice.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>cmm_GSelectorCodingWebService_GSImportExportService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://127.0.0.1:8080/ArbitronTallyWebServices/tally%3fwsdl">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\TallyService\</RelPath>
+      <UpdateFromURL>http://127.0.0.1:8080/ArbitronTallyWebServices/tally%3fwsdl</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>CMM_DLL_TallyService_ArbitronTallyWebServiceImplService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://dataservice.mediabase.com/MBDataSVCbeta/MBDataSVC.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\com.mediabase.dataservice1\</RelPath>
+      <UpdateFromURL>http://dataservice.mediabase.com/MBDataSVCbeta/MBDataSVC.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>CMM_DLL_com_mediabase_dataservice1_MBDataSvc</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://hookexchange.com/hxm.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\com.hookexchange\</RelPath>
+      <UpdateFromURL>http://hookexchange.com/hxm.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>CMM_DLL_com_hookexchange_HXM</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="https://core.criticalmassmedia.com/cmm-ws.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\com.criticalmassmedia.core\</RelPath>
+      <UpdateFromURL>https://core.criticalmassmedia.com/cmm-ws.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>CMM_com_criticalmassmedia_core_CMM_WS</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="https://data.mediamonitors.com/mmwebservices/service1.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\com.mediamonitors.data\</RelPath>
+      <UpdateFromURL>https://data.mediamonitors.com/mmwebservices/service1.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>CMM_com_mediamonitors_data_Service1</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="https://data.mediamonitors.com/mscore/Mscore.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\com.mediamonitors.dataMScore\</RelPath>
+      <UpdateFromURL>https://data.mediamonitors.com/mscore/Mscore.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>CMM_com_mediamonitors_dataMScore_MscoreWS</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="https://dev.criticalmassmedia.com/www.criticalmassmedia.com/cmm-ws.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\com.criticalmassmedia.dev\</RelPath>
+      <UpdateFromURL>https://dev.criticalmassmedia.com/www.criticalmassmedia.com/cmm-ws.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>CMM_DLL_com_criticalmassmedia_dev_cmm_ws</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="https://www.criticalmassmedia.com/cornerstone.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\com.criticalmassmedia.cornerstone\</RelPath>
+      <UpdateFromURL>https://www.criticalmassmedia.com/cornerstone.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>CMM_DLL_com_criticalmassmedia_cornerstone_cornerstone</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".editorconfig" />
+    <None Include="app.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\com.criticalmassmedia.core\cmm-ws.wsdl" />
+    <None Include="Web References\com.criticalmassmedia.core\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\com.criticalmassmedia.cornerstone\cornerstone.disco" />
+    <None Include="Web References\com.criticalmassmedia.cornerstone\cornerstone.wsdl" />
+    <None Include="Web References\com.criticalmassmedia.cornerstone\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\com.criticalmassmedia.dev\cmm-ws.wsdl" />
+    <None Include="Web References\com.criticalmassmedia.dev\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\com.mediamonitors.dataMScore\Mscore.wsdl" />
+    <None Include="Web References\com.mediamonitors.dataMScore\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\com.mediamonitors.data\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\com.mediamonitors.data\service1.wsdl" />
+    <None Include="Web References\GSelectorCodingWebService\gsimportexportservice.disco" />
+    <None Include="Web References\GSelectorCodingWebService\gsimportexportservice.wsdl" />
+    <None Include="Web References\GSelectorCodingWebService\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\com.hookexchange\hxm.wsdl" />
+    <None Include="Web References\com.hookexchange\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\com.mediabase.dataservice1\MBDataSVC.wsdl" />
+    <None Include="Web References\com.mediabase.dataservice1\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\TallyService\ArbitronTallyWebServiceImplService.wsdl" />
+    <None Include="Web References\TallyService\attributeDescriptorList1.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\TallyService\attributeValueDescriptorList1.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\TallyService\countyGeographyList1.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\TallyService\dayPartQuaterHourCount1.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\TallyService\duplicationEstimateResult1.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\TallyService\estimateCalculationTypeList1.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\TallyService\estimateResult1.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\TallyService\geographyList1.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\TallyService\qualitativeMetaDataList1.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\TallyService\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\TallyService\reportingDataSetList1.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\TallyService\requestStatus1.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\TallyService\stationList1.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\TallyService\tally.xsd">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Web References\com.criticalmassmedia.dev\cmm-ws.disco" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Web References\com.hookexchange\hxm.disco" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Web References\com.mediabase.dataservice1\MBDataSVC.disco" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Web References\GSelectorCodingWebService\gsimportexportservice.disco" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Web References\com.criticalmassmedia.core\cmm-ws.disco" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Web References\com.mediamonitors.data\service1.disco" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Web References\com.mediamonitors.dataMScore\Mscore.disco" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Database_Health_Check_Report.html" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

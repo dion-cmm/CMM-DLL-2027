@@ -1,0 +1,1113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:tns="http://www.mediamonitors.com/MMWebServices/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" targetNamespace="http://www.mediamonitors.com/MMWebServices/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://www.mediamonitors.com/MMWebServices/">
+      <s:element name="VerifyMe">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VerifyMeResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VerifyMeResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMscoresForStationPeriod">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="Station_id" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Min_PlayCount" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Period" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMscoresForStationPeriodResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMscoresForStationPeriodResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMscoresForStationPeriodWithNumPeriods">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="Station_id" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Min_PlayCount" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Period" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Num_Periods" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMscoresForStationPeriodWithNumPeriodsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMscoresForStationPeriodWithNumPeriodsResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMscoresAndWeeklySwitch">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="Station_id" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Min_PlayCount" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Period" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Num_Periods" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMscoresAndWeeklySwitchResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMscoresAndWeeklySwitchResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMscoreDataAll">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="Station_id" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Min_PlayCount" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Period" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Num_Periods" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMscoreDataAllResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMscoreDataAllResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMscoreDataAllV02">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="Station_id" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Min_PlayCount" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Period" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Num_Periods" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMscoreDataAllV02Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMscoreDataAllV02Result">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMBSongID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MMSongIDString" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMBSongIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMBSongIDResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLicensedMscoreStations">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLicensedMscoreStationsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLicensedMscoreStationsResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLicensedPPMStations">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLicensedPPMStationsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLicensedPPMStationsResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAvgPanelists">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="StartDate" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="EndDate" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="StartTime" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="EndTime" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="StationID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="PanelID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAvgPanelistsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="GetAvgPanelistsResult" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="returnMessage" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="avgPanelists">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPPMPanels">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPPMPanelsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetPPMPanelsResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAudienceReaction">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="stationID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="startDate" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAudienceReactionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="GetAudienceReactionResult" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="returnMessage" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="audienceReaction">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="string" nillable="true" type="s:string" />
+      <s:element name="DataSet" nillable="true">
+        <s:complexType>
+          <s:sequence>
+            <s:element ref="s:schema" />
+            <s:any />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="VerifyMeSoapIn">
+    <wsdl:part name="parameters" element="tns:VerifyMe" />
+  </wsdl:message>
+  <wsdl:message name="VerifyMeSoapOut">
+    <wsdl:part name="parameters" element="tns:VerifyMeResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresForStationPeriodSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMscoresForStationPeriod" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresForStationPeriodSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMscoresForStationPeriodResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresForStationPeriodWithNumPeriodsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMscoresForStationPeriodWithNumPeriods" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresForStationPeriodWithNumPeriodsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMscoresForStationPeriodWithNumPeriodsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresAndWeeklySwitchSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMscoresAndWeeklySwitch" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresAndWeeklySwitchSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMscoresAndWeeklySwitchResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoreDataAllSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMscoreDataAll" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoreDataAllSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMscoreDataAllResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoreDataAllV02SoapIn">
+    <wsdl:part name="parameters" element="tns:GetMscoreDataAllV02" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoreDataAllV02SoapOut">
+    <wsdl:part name="parameters" element="tns:GetMscoreDataAllV02Response" />
+  </wsdl:message>
+  <wsdl:message name="GetMBSongIDSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMBSongID" />
+  </wsdl:message>
+  <wsdl:message name="GetMBSongIDSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMBSongIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedMscoreStationsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLicensedMscoreStations" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedMscoreStationsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLicensedMscoreStationsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedPPMStationsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLicensedPPMStations" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedPPMStationsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLicensedPPMStationsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAvgPanelistsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAvgPanelists" />
+  </wsdl:message>
+  <wsdl:message name="GetAvgPanelistsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAvgPanelistsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetPPMPanelsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetPPMPanels" />
+  </wsdl:message>
+  <wsdl:message name="GetPPMPanelsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetPPMPanelsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAudienceReactionSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAudienceReaction" />
+  </wsdl:message>
+  <wsdl:message name="GetAudienceReactionSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAudienceReactionResponse" />
+  </wsdl:message>
+  <wsdl:message name="VerifyMeHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="VerifyMeHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresForStationPeriodHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="Station_id" type="s:string" />
+    <wsdl:part name="Min_PlayCount" type="s:string" />
+    <wsdl:part name="Period" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresForStationPeriodHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresForStationPeriodWithNumPeriodsHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="Station_id" type="s:string" />
+    <wsdl:part name="Min_PlayCount" type="s:string" />
+    <wsdl:part name="Period" type="s:string" />
+    <wsdl:part name="Num_Periods" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresForStationPeriodWithNumPeriodsHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresAndWeeklySwitchHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="Station_id" type="s:string" />
+    <wsdl:part name="Min_PlayCount" type="s:string" />
+    <wsdl:part name="Period" type="s:string" />
+    <wsdl:part name="Num_Periods" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresAndWeeklySwitchHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoreDataAllHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="Station_id" type="s:string" />
+    <wsdl:part name="Min_PlayCount" type="s:string" />
+    <wsdl:part name="Period" type="s:string" />
+    <wsdl:part name="Num_Periods" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoreDataAllHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoreDataAllV02HttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="Station_id" type="s:string" />
+    <wsdl:part name="Min_PlayCount" type="s:string" />
+    <wsdl:part name="Period" type="s:string" />
+    <wsdl:part name="Num_Periods" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoreDataAllV02HttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetMBSongIDHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="MMSongIDString" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetMBSongIDHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedMscoreStationsHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedMscoreStationsHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedPPMStationsHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedPPMStationsHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetPPMPanelsHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetPPMPanelsHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="VerifyMeHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="VerifyMeHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresForStationPeriodHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="Station_id" type="s:string" />
+    <wsdl:part name="Min_PlayCount" type="s:string" />
+    <wsdl:part name="Period" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresForStationPeriodHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresForStationPeriodWithNumPeriodsHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="Station_id" type="s:string" />
+    <wsdl:part name="Min_PlayCount" type="s:string" />
+    <wsdl:part name="Period" type="s:string" />
+    <wsdl:part name="Num_Periods" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresForStationPeriodWithNumPeriodsHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresAndWeeklySwitchHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="Station_id" type="s:string" />
+    <wsdl:part name="Min_PlayCount" type="s:string" />
+    <wsdl:part name="Period" type="s:string" />
+    <wsdl:part name="Num_Periods" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoresAndWeeklySwitchHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoreDataAllHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="Station_id" type="s:string" />
+    <wsdl:part name="Min_PlayCount" type="s:string" />
+    <wsdl:part name="Period" type="s:string" />
+    <wsdl:part name="Num_Periods" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoreDataAllHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoreDataAllV02HttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="Station_id" type="s:string" />
+    <wsdl:part name="Min_PlayCount" type="s:string" />
+    <wsdl:part name="Period" type="s:string" />
+    <wsdl:part name="Num_Periods" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetMscoreDataAllV02HttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetMBSongIDHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+    <wsdl:part name="MMSongIDString" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetMBSongIDHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedMscoreStationsHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedMscoreStationsHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedPPMStationsHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLicensedPPMStationsHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="GetPPMPanelsHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="password" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetPPMPanelsHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:portType name="MscoreWSSoap">
+    <wsdl:operation name="VerifyMe">
+      <wsdl:input message="tns:VerifyMeSoapIn" />
+      <wsdl:output message="tns:VerifyMeSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresForStationPeriod">
+      <wsdl:input message="tns:GetMscoresForStationPeriodSoapIn" />
+      <wsdl:output message="tns:GetMscoresForStationPeriodSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresForStationPeriodWithNumPeriods">
+      <wsdl:input message="tns:GetMscoresForStationPeriodWithNumPeriodsSoapIn" />
+      <wsdl:output message="tns:GetMscoresForStationPeriodWithNumPeriodsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresAndWeeklySwitch">
+      <wsdl:input message="tns:GetMscoresAndWeeklySwitchSoapIn" />
+      <wsdl:output message="tns:GetMscoresAndWeeklySwitchSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoreDataAll">
+      <wsdl:input message="tns:GetMscoreDataAllSoapIn" />
+      <wsdl:output message="tns:GetMscoreDataAllSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoreDataAllV02">
+      <wsdl:input message="tns:GetMscoreDataAllV02SoapIn" />
+      <wsdl:output message="tns:GetMscoreDataAllV02SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMBSongID">
+      <wsdl:input message="tns:GetMBSongIDSoapIn" />
+      <wsdl:output message="tns:GetMBSongIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedMscoreStations">
+      <wsdl:input message="tns:GetLicensedMscoreStationsSoapIn" />
+      <wsdl:output message="tns:GetLicensedMscoreStationsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedPPMStations">
+      <wsdl:input message="tns:GetLicensedPPMStationsSoapIn" />
+      <wsdl:output message="tns:GetLicensedPPMStationsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAvgPanelists">
+      <wsdl:input message="tns:GetAvgPanelistsSoapIn" />
+      <wsdl:output message="tns:GetAvgPanelistsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPPMPanels">
+      <wsdl:input message="tns:GetPPMPanelsSoapIn" />
+      <wsdl:output message="tns:GetPPMPanelsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAudienceReaction">
+      <wsdl:input message="tns:GetAudienceReactionSoapIn" />
+      <wsdl:output message="tns:GetAudienceReactionSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="MscoreWSHttpGet">
+    <wsdl:operation name="VerifyMe">
+      <wsdl:input message="tns:VerifyMeHttpGetIn" />
+      <wsdl:output message="tns:VerifyMeHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresForStationPeriod">
+      <wsdl:input message="tns:GetMscoresForStationPeriodHttpGetIn" />
+      <wsdl:output message="tns:GetMscoresForStationPeriodHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresForStationPeriodWithNumPeriods">
+      <wsdl:input message="tns:GetMscoresForStationPeriodWithNumPeriodsHttpGetIn" />
+      <wsdl:output message="tns:GetMscoresForStationPeriodWithNumPeriodsHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresAndWeeklySwitch">
+      <wsdl:input message="tns:GetMscoresAndWeeklySwitchHttpGetIn" />
+      <wsdl:output message="tns:GetMscoresAndWeeklySwitchHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoreDataAll">
+      <wsdl:input message="tns:GetMscoreDataAllHttpGetIn" />
+      <wsdl:output message="tns:GetMscoreDataAllHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoreDataAllV02">
+      <wsdl:input message="tns:GetMscoreDataAllV02HttpGetIn" />
+      <wsdl:output message="tns:GetMscoreDataAllV02HttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMBSongID">
+      <wsdl:input message="tns:GetMBSongIDHttpGetIn" />
+      <wsdl:output message="tns:GetMBSongIDHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedMscoreStations">
+      <wsdl:input message="tns:GetLicensedMscoreStationsHttpGetIn" />
+      <wsdl:output message="tns:GetLicensedMscoreStationsHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedPPMStations">
+      <wsdl:input message="tns:GetLicensedPPMStationsHttpGetIn" />
+      <wsdl:output message="tns:GetLicensedPPMStationsHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPPMPanels">
+      <wsdl:input message="tns:GetPPMPanelsHttpGetIn" />
+      <wsdl:output message="tns:GetPPMPanelsHttpGetOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="MscoreWSHttpPost">
+    <wsdl:operation name="VerifyMe">
+      <wsdl:input message="tns:VerifyMeHttpPostIn" />
+      <wsdl:output message="tns:VerifyMeHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresForStationPeriod">
+      <wsdl:input message="tns:GetMscoresForStationPeriodHttpPostIn" />
+      <wsdl:output message="tns:GetMscoresForStationPeriodHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresForStationPeriodWithNumPeriods">
+      <wsdl:input message="tns:GetMscoresForStationPeriodWithNumPeriodsHttpPostIn" />
+      <wsdl:output message="tns:GetMscoresForStationPeriodWithNumPeriodsHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresAndWeeklySwitch">
+      <wsdl:input message="tns:GetMscoresAndWeeklySwitchHttpPostIn" />
+      <wsdl:output message="tns:GetMscoresAndWeeklySwitchHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoreDataAll">
+      <wsdl:input message="tns:GetMscoreDataAllHttpPostIn" />
+      <wsdl:output message="tns:GetMscoreDataAllHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoreDataAllV02">
+      <wsdl:input message="tns:GetMscoreDataAllV02HttpPostIn" />
+      <wsdl:output message="tns:GetMscoreDataAllV02HttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMBSongID">
+      <wsdl:input message="tns:GetMBSongIDHttpPostIn" />
+      <wsdl:output message="tns:GetMBSongIDHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedMscoreStations">
+      <wsdl:input message="tns:GetLicensedMscoreStationsHttpPostIn" />
+      <wsdl:output message="tns:GetLicensedMscoreStationsHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedPPMStations">
+      <wsdl:input message="tns:GetLicensedPPMStationsHttpPostIn" />
+      <wsdl:output message="tns:GetLicensedPPMStationsHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPPMPanels">
+      <wsdl:input message="tns:GetPPMPanelsHttpPostIn" />
+      <wsdl:output message="tns:GetPPMPanelsHttpPostOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="MscoreWSSoap" type="tns:MscoreWSSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="VerifyMe">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/VerifyMe" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresForStationPeriod">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetMscoresForStationPeriod" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresForStationPeriodWithNumPeriods">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetMscoresForStationPeriodWithNumPeriods" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresAndWeeklySwitch">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetMscoresAndWeeklySwitch" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoreDataAll">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetMscoreDataAll" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoreDataAllV02">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetMscoreDataAllV02" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMBSongID">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetMBSongID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedMscoreStations">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetLicensedMscoreStations" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedPPMStations">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetLicensedPPMStations" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAvgPanelists">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetAvgPanelists" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPPMPanels">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetPPMPanels" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAudienceReaction">
+      <soap:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetAudienceReaction" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="MscoreWSSoap12" type="tns:MscoreWSSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="VerifyMe">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/VerifyMe" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresForStationPeriod">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetMscoresForStationPeriod" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresForStationPeriodWithNumPeriods">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetMscoresForStationPeriodWithNumPeriods" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresAndWeeklySwitch">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetMscoresAndWeeklySwitch" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoreDataAll">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetMscoreDataAll" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoreDataAllV02">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetMscoreDataAllV02" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMBSongID">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetMBSongID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedMscoreStations">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetLicensedMscoreStations" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedPPMStations">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetLicensedPPMStations" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAvgPanelists">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetAvgPanelists" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPPMPanels">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetPPMPanels" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAudienceReaction">
+      <soap12:operation soapAction="http://www.mediamonitors.com/MMWebServices/GetAudienceReaction" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="MscoreWSHttpGet" type="tns:MscoreWSHttpGet">
+    <http:binding verb="GET" />
+    <wsdl:operation name="VerifyMe">
+      <http:operation location="/VerifyMe" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresForStationPeriod">
+      <http:operation location="/GetMscoresForStationPeriod" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresForStationPeriodWithNumPeriods">
+      <http:operation location="/GetMscoresForStationPeriodWithNumPeriods" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresAndWeeklySwitch">
+      <http:operation location="/GetMscoresAndWeeklySwitch" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoreDataAll">
+      <http:operation location="/GetMscoreDataAll" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoreDataAllV02">
+      <http:operation location="/GetMscoreDataAllV02" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMBSongID">
+      <http:operation location="/GetMBSongID" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedMscoreStations">
+      <http:operation location="/GetLicensedMscoreStations" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedPPMStations">
+      <http:operation location="/GetLicensedPPMStations" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPPMPanels">
+      <http:operation location="/GetPPMPanels" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="MscoreWSHttpPost" type="tns:MscoreWSHttpPost">
+    <http:binding verb="POST" />
+    <wsdl:operation name="VerifyMe">
+      <http:operation location="/VerifyMe" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresForStationPeriod">
+      <http:operation location="/GetMscoresForStationPeriod" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresForStationPeriodWithNumPeriods">
+      <http:operation location="/GetMscoresForStationPeriodWithNumPeriods" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoresAndWeeklySwitch">
+      <http:operation location="/GetMscoresAndWeeklySwitch" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoreDataAll">
+      <http:operation location="/GetMscoreDataAll" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMscoreDataAllV02">
+      <http:operation location="/GetMscoreDataAllV02" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMBSongID">
+      <http:operation location="/GetMBSongID" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedMscoreStations">
+      <http:operation location="/GetLicensedMscoreStations" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLicensedPPMStations">
+      <http:operation location="/GetLicensedPPMStations" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPPMPanels">
+      <http:operation location="/GetPPMPanels" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="MscoreWS">
+    <wsdl:port name="MscoreWSSoap" binding="tns:MscoreWSSoap">
+      <soap:address location="https://data.mediamonitors.com/mscore/Mscore.asmx" />
+    </wsdl:port>
+    <wsdl:port name="MscoreWSSoap12" binding="tns:MscoreWSSoap12">
+      <soap12:address location="https://data.mediamonitors.com/mscore/Mscore.asmx" />
+    </wsdl:port>
+    <wsdl:port name="MscoreWSHttpGet" binding="tns:MscoreWSHttpGet">
+      <http:address location="https://data.mediamonitors.com/mscore/Mscore.asmx" />
+    </wsdl:port>
+    <wsdl:port name="MscoreWSHttpPost" binding="tns:MscoreWSHttpPost">
+      <http:address location="https://data.mediamonitors.com/mscore/Mscore.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

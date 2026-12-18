@@ -1,0 +1,1947 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://www.mediabase.com/MBDataSvc/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://www.mediabase.com/MBDataSvc/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://www.mediabase.com/MBDataSvc/">
+      <s:element name="GetRealtimeStations_wFCCid">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRealtimeStations_wFCCidResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetRealtimeStations_wFCCidResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRealtimeStations">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRealtimeStationsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetRealtimeStationsResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRealtimeDetectionsSmoothed_wFCCid">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="PreviousSequence" type="s:long" />
+            <s:element minOccurs="1" maxOccurs="1" name="MaxRows" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRealtimeDetectionsSmoothed_wFCCidResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetRealtimeDetectionsSmoothed_wFCCidResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRealtimeDetectionsSmoothed">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="PreviousSequence" type="s:long" />
+            <s:element minOccurs="1" maxOccurs="1" name="MaxRows" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRealtimeDetectionsSmoothedResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetRealtimeDetectionsSmoothedResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRealtimeDetectionsRaw_wFCCid">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="PreviousSequence" type="s:long" />
+            <s:element minOccurs="1" maxOccurs="1" name="MaxRows" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRealtimeDetectionsRaw_wFCCidResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetRealtimeDetectionsRaw_wFCCidResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRealtimeDetectionsRaw">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="PreviousSequence" type="s:long" />
+            <s:element minOccurs="1" maxOccurs="1" name="MaxRows" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRealtimeDetectionsRawResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetRealtimeDetectionsRawResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SongMapChangesByDate">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Start_Date" type="s:dateTime" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SongMapChangesByDateResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SongMapChangesByDateResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStations_wFCCid">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStations_wFCCidResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetStations_wFCCidResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetFormats">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetFormatsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetFormatsResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPowerPlaylist">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPowerPlaylistResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetPowerPlaylistResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetBreaks">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Start_Date" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="End_Date" type="s:dateTime" />
+            <s:element minOccurs="0" maxOccurs="1" name="station" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetBreaksResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetBreaksResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStations">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStationsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetStationsResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSpins_wFCCid">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="c_let" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="dtStart" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="dtEnd" type="s:dateTime" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSpins_wFCCidResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetSpins_wFCCidResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSpins">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="c_let" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="dtStart" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="dtEnd" type="s:dateTime" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSpinsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetSpinsResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSpins2_wFCCid">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="c_let" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="dtStart" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="dtEnd" type="s:dateTime" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSpins2_wFCCidResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetSpins2_wFCCidResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSpins2">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="c_let" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="dtStart" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="dtEnd" type="s:dateTime" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSpins2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetSpins2Result">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetHistoricalSpinsByStation_wFCCid">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="song_id" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="c_let" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="dtStart" nillable="true" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="dtEnd" nillable="true" type="s:dateTime" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetHistoricalSpinsByStation_wFCCidResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetHistoricalSpinsByStation_wFCCidResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetHistoricalSpinsByStation">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="song_id" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="c_let" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="dtStart" nillable="true" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="dtEnd" nillable="true" type="s:dateTime" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetHistoricalSpinsByStationResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetHistoricalSpinsByStationResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStationSongHistory">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="c_let" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStationSongHistoryResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetStationSongHistoryResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStations7DayPlaylist">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="c_let" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="grc" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStations7DayPlaylistResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetStations7DayPlaylistResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPublishedChart">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="format" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="GRC" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="showtopn" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPublishedChartResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetPublishedChartResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPublishedChartForDate">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="WeekEnding" nillable="true" type="s:dateTime" />
+            <s:element minOccurs="0" maxOccurs="1" name="format" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="GRC" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="showtopn" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPublishedChartForDateResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetPublishedChartForDateResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRollingChart">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="format" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="GRC" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="showtopn" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRollingChartResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetRollingChartResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRollingChartMediabaseALL">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="format" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="GRC" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="showtopn" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetRollingChartMediabaseALLResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetRollingChartMediabaseALLResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSongInfo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="song_id" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSongInfoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetSongInfoResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStationAirplaySummary_wFCCid">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Start_Date" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="End_Date" type="s:dateTime" />
+            <s:element minOccurs="0" maxOccurs="1" name="station" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStationAirplaySummary_wFCCidResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetStationAirplaySummary_wFCCidResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStationAirplaySummary">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Start_Date" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="End_Date" type="s:dateTime" />
+            <s:element minOccurs="0" maxOccurs="1" name="station" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetStationAirplaySummaryResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetStationAirplaySummaryResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InsertMusicPointSongID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="MBSongID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="MusicPointID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InsertMusicPointSongIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="InsertMusicPointSongIDResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMixShowChart">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMixShowChartResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMixShowChartResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSpinsbySongID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="SongID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="dtStart" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="TimeInterval" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSpinsbySongIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetSpinsbySongIDResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSongsByArtistOrTitle">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Artist" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Title" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetSongsByArtistOrTitleResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetSongsByArtistOrTitleResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPublishedChartShowNTop40">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="format" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPublishedChartShowNTop40Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetPublishedChartShowNTop40Result">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPublishedChartsATTop40Records">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="format" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="year" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="week" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPublishedChartsATTop40RecordsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetPublishedChartsATTop40RecordsResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMBPlayerADLink">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FormatName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMBPlayerADLinkResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMBPlayerADLinkResult" type="tns:ArrayOfString" />
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfString">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="string" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetMBLogonADLink">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FormatName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMBLogonADLinkResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMBLogonADLinkResult" type="tns:ArrayOfString" />
+            <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Error" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VerifyMe">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VerifyMeResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VerifyMeResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="GetRealtimeStations_wFCCidSoapIn">
+    <wsdl:part name="parameters" element="tns:GetRealtimeStations_wFCCid" />
+  </wsdl:message>
+  <wsdl:message name="GetRealtimeStations_wFCCidSoapOut">
+    <wsdl:part name="parameters" element="tns:GetRealtimeStations_wFCCidResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetRealtimeStationsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetRealtimeStations" />
+  </wsdl:message>
+  <wsdl:message name="GetRealtimeStationsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetRealtimeStationsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetRealtimeDetectionsSmoothed_wFCCidSoapIn">
+    <wsdl:part name="parameters" element="tns:GetRealtimeDetectionsSmoothed_wFCCid" />
+  </wsdl:message>
+  <wsdl:message name="GetRealtimeDetectionsSmoothed_wFCCidSoapOut">
+    <wsdl:part name="parameters" element="tns:GetRealtimeDetectionsSmoothed_wFCCidResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetRealtimeDetectionsSmoothedSoapIn">
+    <wsdl:part name="parameters" element="tns:GetRealtimeDetectionsSmoothed" />
+  </wsdl:message>
+  <wsdl:message name="GetRealtimeDetectionsSmoothedSoapOut">
+    <wsdl:part name="parameters" element="tns:GetRealtimeDetectionsSmoothedResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetRealtimeDetectionsRaw_wFCCidSoapIn">
+    <wsdl:part name="parameters" element="tns:GetRealtimeDetectionsRaw_wFCCid" />
+  </wsdl:message>
+  <wsdl:message name="GetRealtimeDetectionsRaw_wFCCidSoapOut">
+    <wsdl:part name="parameters" element="tns:GetRealtimeDetectionsRaw_wFCCidResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetRealtimeDetectionsRawSoapIn">
+    <wsdl:part name="parameters" element="tns:GetRealtimeDetectionsRaw" />
+  </wsdl:message>
+  <wsdl:message name="GetRealtimeDetectionsRawSoapOut">
+    <wsdl:part name="parameters" element="tns:GetRealtimeDetectionsRawResponse" />
+  </wsdl:message>
+  <wsdl:message name="SongMapChangesByDateSoapIn">
+    <wsdl:part name="parameters" element="tns:SongMapChangesByDate" />
+  </wsdl:message>
+  <wsdl:message name="SongMapChangesByDateSoapOut">
+    <wsdl:part name="parameters" element="tns:SongMapChangesByDateResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetStations_wFCCidSoapIn">
+    <wsdl:part name="parameters" element="tns:GetStations_wFCCid" />
+  </wsdl:message>
+  <wsdl:message name="GetStations_wFCCidSoapOut">
+    <wsdl:part name="parameters" element="tns:GetStations_wFCCidResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetFormatsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetFormats" />
+  </wsdl:message>
+  <wsdl:message name="GetFormatsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetFormatsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetPowerPlaylistSoapIn">
+    <wsdl:part name="parameters" element="tns:GetPowerPlaylist" />
+  </wsdl:message>
+  <wsdl:message name="GetPowerPlaylistSoapOut">
+    <wsdl:part name="parameters" element="tns:GetPowerPlaylistResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetBreaksSoapIn">
+    <wsdl:part name="parameters" element="tns:GetBreaks" />
+  </wsdl:message>
+  <wsdl:message name="GetBreaksSoapOut">
+    <wsdl:part name="parameters" element="tns:GetBreaksResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetStationsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetStations" />
+  </wsdl:message>
+  <wsdl:message name="GetStationsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetStationsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetSpins_wFCCidSoapIn">
+    <wsdl:part name="parameters" element="tns:GetSpins_wFCCid" />
+  </wsdl:message>
+  <wsdl:message name="GetSpins_wFCCidSoapOut">
+    <wsdl:part name="parameters" element="tns:GetSpins_wFCCidResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetSpinsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetSpins" />
+  </wsdl:message>
+  <wsdl:message name="GetSpinsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetSpinsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetSpins2_wFCCidSoapIn">
+    <wsdl:part name="parameters" element="tns:GetSpins2_wFCCid" />
+  </wsdl:message>
+  <wsdl:message name="GetSpins2_wFCCidSoapOut">
+    <wsdl:part name="parameters" element="tns:GetSpins2_wFCCidResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetSpins2SoapIn">
+    <wsdl:part name="parameters" element="tns:GetSpins2" />
+  </wsdl:message>
+  <wsdl:message name="GetSpins2SoapOut">
+    <wsdl:part name="parameters" element="tns:GetSpins2Response" />
+  </wsdl:message>
+  <wsdl:message name="GetHistoricalSpinsByStation_wFCCidSoapIn">
+    <wsdl:part name="parameters" element="tns:GetHistoricalSpinsByStation_wFCCid" />
+  </wsdl:message>
+  <wsdl:message name="GetHistoricalSpinsByStation_wFCCidSoapOut">
+    <wsdl:part name="parameters" element="tns:GetHistoricalSpinsByStation_wFCCidResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetHistoricalSpinsByStationSoapIn">
+    <wsdl:part name="parameters" element="tns:GetHistoricalSpinsByStation" />
+  </wsdl:message>
+  <wsdl:message name="GetHistoricalSpinsByStationSoapOut">
+    <wsdl:part name="parameters" element="tns:GetHistoricalSpinsByStationResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetStationSongHistorySoapIn">
+    <wsdl:part name="parameters" element="tns:GetStationSongHistory" />
+  </wsdl:message>
+  <wsdl:message name="GetStationSongHistorySoapOut">
+    <wsdl:part name="parameters" element="tns:GetStationSongHistoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetStations7DayPlaylistSoapIn">
+    <wsdl:part name="parameters" element="tns:GetStations7DayPlaylist" />
+  </wsdl:message>
+  <wsdl:message name="GetStations7DayPlaylistSoapOut">
+    <wsdl:part name="parameters" element="tns:GetStations7DayPlaylistResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetPublishedChartSoapIn">
+    <wsdl:part name="parameters" element="tns:GetPublishedChart" />
+  </wsdl:message>
+  <wsdl:message name="GetPublishedChartSoapOut">
+    <wsdl:part name="parameters" element="tns:GetPublishedChartResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetPublishedChartForDateSoapIn">
+    <wsdl:part name="parameters" element="tns:GetPublishedChartForDate" />
+  </wsdl:message>
+  <wsdl:message name="GetPublishedChartForDateSoapOut">
+    <wsdl:part name="parameters" element="tns:GetPublishedChartForDateResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetRollingChartSoapIn">
+    <wsdl:part name="parameters" element="tns:GetRollingChart" />
+  </wsdl:message>
+  <wsdl:message name="GetRollingChartSoapOut">
+    <wsdl:part name="parameters" element="tns:GetRollingChartResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetRollingChartMediabaseALLSoapIn">
+    <wsdl:part name="parameters" element="tns:GetRollingChartMediabaseALL" />
+  </wsdl:message>
+  <wsdl:message name="GetRollingChartMediabaseALLSoapOut">
+    <wsdl:part name="parameters" element="tns:GetRollingChartMediabaseALLResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetSongInfoSoapIn">
+    <wsdl:part name="parameters" element="tns:GetSongInfo" />
+  </wsdl:message>
+  <wsdl:message name="GetSongInfoSoapOut">
+    <wsdl:part name="parameters" element="tns:GetSongInfoResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetStationAirplaySummary_wFCCidSoapIn">
+    <wsdl:part name="parameters" element="tns:GetStationAirplaySummary_wFCCid" />
+  </wsdl:message>
+  <wsdl:message name="GetStationAirplaySummary_wFCCidSoapOut">
+    <wsdl:part name="parameters" element="tns:GetStationAirplaySummary_wFCCidResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetStationAirplaySummarySoapIn">
+    <wsdl:part name="parameters" element="tns:GetStationAirplaySummary" />
+  </wsdl:message>
+  <wsdl:message name="GetStationAirplaySummarySoapOut">
+    <wsdl:part name="parameters" element="tns:GetStationAirplaySummaryResponse" />
+  </wsdl:message>
+  <wsdl:message name="InsertMusicPointSongIDSoapIn">
+    <wsdl:part name="parameters" element="tns:InsertMusicPointSongID" />
+  </wsdl:message>
+  <wsdl:message name="InsertMusicPointSongIDSoapOut">
+    <wsdl:part name="parameters" element="tns:InsertMusicPointSongIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMixShowChartSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMixShowChart" />
+  </wsdl:message>
+  <wsdl:message name="GetMixShowChartSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMixShowChartResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetSpinsbySongIDSoapIn">
+    <wsdl:part name="parameters" element="tns:GetSpinsbySongID" />
+  </wsdl:message>
+  <wsdl:message name="GetSpinsbySongIDSoapOut">
+    <wsdl:part name="parameters" element="tns:GetSpinsbySongIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetSongsByArtistOrTitleSoapIn">
+    <wsdl:part name="parameters" element="tns:GetSongsByArtistOrTitle" />
+  </wsdl:message>
+  <wsdl:message name="GetSongsByArtistOrTitleSoapOut">
+    <wsdl:part name="parameters" element="tns:GetSongsByArtistOrTitleResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetPublishedChartShowNTop40SoapIn">
+    <wsdl:part name="parameters" element="tns:GetPublishedChartShowNTop40" />
+  </wsdl:message>
+  <wsdl:message name="GetPublishedChartShowNTop40SoapOut">
+    <wsdl:part name="parameters" element="tns:GetPublishedChartShowNTop40Response" />
+  </wsdl:message>
+  <wsdl:message name="GetPublishedChartsATTop40RecordsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetPublishedChartsATTop40Records" />
+  </wsdl:message>
+  <wsdl:message name="GetPublishedChartsATTop40RecordsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetPublishedChartsATTop40RecordsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMBPlayerADLinkSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMBPlayerADLink" />
+  </wsdl:message>
+  <wsdl:message name="GetMBPlayerADLinkSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMBPlayerADLinkResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMBLogonADLinkSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMBLogonADLink" />
+  </wsdl:message>
+  <wsdl:message name="GetMBLogonADLinkSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMBLogonADLinkResponse" />
+  </wsdl:message>
+  <wsdl:message name="VerifyMeSoapIn">
+    <wsdl:part name="parameters" element="tns:VerifyMe" />
+  </wsdl:message>
+  <wsdl:message name="VerifyMeSoapOut">
+    <wsdl:part name="parameters" element="tns:VerifyMeResponse" />
+  </wsdl:message>
+  <wsdl:portType name="MBDataSvcSoap">
+    <wsdl:operation name="GetRealtimeStations_wFCCid">
+      <wsdl:input message="tns:GetRealtimeStations_wFCCidSoapIn" />
+      <wsdl:output message="tns:GetRealtimeStations_wFCCidSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRealtimeStations">
+      <wsdl:input message="tns:GetRealtimeStationsSoapIn" />
+      <wsdl:output message="tns:GetRealtimeStationsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRealtimeDetectionsSmoothed_wFCCid">
+      <wsdl:input message="tns:GetRealtimeDetectionsSmoothed_wFCCidSoapIn" />
+      <wsdl:output message="tns:GetRealtimeDetectionsSmoothed_wFCCidSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRealtimeDetectionsSmoothed">
+      <wsdl:input message="tns:GetRealtimeDetectionsSmoothedSoapIn" />
+      <wsdl:output message="tns:GetRealtimeDetectionsSmoothedSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRealtimeDetectionsRaw_wFCCid">
+      <wsdl:input message="tns:GetRealtimeDetectionsRaw_wFCCidSoapIn" />
+      <wsdl:output message="tns:GetRealtimeDetectionsRaw_wFCCidSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRealtimeDetectionsRaw">
+      <wsdl:input message="tns:GetRealtimeDetectionsRawSoapIn" />
+      <wsdl:output message="tns:GetRealtimeDetectionsRawSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SongMapChangesByDate">
+      <wsdl:input message="tns:SongMapChangesByDateSoapIn" />
+      <wsdl:output message="tns:SongMapChangesByDateSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStations_wFCCid">
+      <wsdl:input message="tns:GetStations_wFCCidSoapIn" />
+      <wsdl:output message="tns:GetStations_wFCCidSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetFormats">
+      <wsdl:input message="tns:GetFormatsSoapIn" />
+      <wsdl:output message="tns:GetFormatsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPowerPlaylist">
+      <wsdl:input message="tns:GetPowerPlaylistSoapIn" />
+      <wsdl:output message="tns:GetPowerPlaylistSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBreaks">
+      <wsdl:input message="tns:GetBreaksSoapIn" />
+      <wsdl:output message="tns:GetBreaksSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStations">
+      <wsdl:input message="tns:GetStationsSoapIn" />
+      <wsdl:output message="tns:GetStationsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSpins_wFCCid">
+      <wsdl:input message="tns:GetSpins_wFCCidSoapIn" />
+      <wsdl:output message="tns:GetSpins_wFCCidSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSpins">
+      <wsdl:input message="tns:GetSpinsSoapIn" />
+      <wsdl:output message="tns:GetSpinsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSpins2_wFCCid">
+      <wsdl:input message="tns:GetSpins2_wFCCidSoapIn" />
+      <wsdl:output message="tns:GetSpins2_wFCCidSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSpins2">
+      <wsdl:input message="tns:GetSpins2SoapIn" />
+      <wsdl:output message="tns:GetSpins2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetHistoricalSpinsByStation_wFCCid">
+      <wsdl:input message="tns:GetHistoricalSpinsByStation_wFCCidSoapIn" />
+      <wsdl:output message="tns:GetHistoricalSpinsByStation_wFCCidSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetHistoricalSpinsByStation">
+      <wsdl:input message="tns:GetHistoricalSpinsByStationSoapIn" />
+      <wsdl:output message="tns:GetHistoricalSpinsByStationSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStationSongHistory">
+      <wsdl:input message="tns:GetStationSongHistorySoapIn" />
+      <wsdl:output message="tns:GetStationSongHistorySoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStations7DayPlaylist">
+      <wsdl:input message="tns:GetStations7DayPlaylistSoapIn" />
+      <wsdl:output message="tns:GetStations7DayPlaylistSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPublishedChart">
+      <wsdl:input message="tns:GetPublishedChartSoapIn" />
+      <wsdl:output message="tns:GetPublishedChartSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPublishedChartForDate">
+      <wsdl:input message="tns:GetPublishedChartForDateSoapIn" />
+      <wsdl:output message="tns:GetPublishedChartForDateSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRollingChart">
+      <wsdl:input message="tns:GetRollingChartSoapIn" />
+      <wsdl:output message="tns:GetRollingChartSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRollingChartMediabaseALL">
+      <wsdl:input message="tns:GetRollingChartMediabaseALLSoapIn" />
+      <wsdl:output message="tns:GetRollingChartMediabaseALLSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSongInfo">
+      <wsdl:input message="tns:GetSongInfoSoapIn" />
+      <wsdl:output message="tns:GetSongInfoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStationAirplaySummary_wFCCid">
+      <wsdl:input message="tns:GetStationAirplaySummary_wFCCidSoapIn" />
+      <wsdl:output message="tns:GetStationAirplaySummary_wFCCidSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStationAirplaySummary">
+      <wsdl:input message="tns:GetStationAirplaySummarySoapIn" />
+      <wsdl:output message="tns:GetStationAirplaySummarySoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertMusicPointSongID">
+      <wsdl:input message="tns:InsertMusicPointSongIDSoapIn" />
+      <wsdl:output message="tns:InsertMusicPointSongIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMixShowChart">
+      <wsdl:input message="tns:GetMixShowChartSoapIn" />
+      <wsdl:output message="tns:GetMixShowChartSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSpinsbySongID">
+      <wsdl:input message="tns:GetSpinsbySongIDSoapIn" />
+      <wsdl:output message="tns:GetSpinsbySongIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSongsByArtistOrTitle">
+      <wsdl:input message="tns:GetSongsByArtistOrTitleSoapIn" />
+      <wsdl:output message="tns:GetSongsByArtistOrTitleSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPublishedChartShowNTop40">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">format parameter values: 1=Top 40, 2=Hot AC, 3=Urban, 4=Rhythmic, 5=Country, 6=Active Rock, 7=Rock, 8=Alternative</wsdl:documentation>
+      <wsdl:input message="tns:GetPublishedChartShowNTop40SoapIn" />
+      <wsdl:output message="tns:GetPublishedChartShowNTop40SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPublishedChartsATTop40Records">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">format parameter is 1 for Top40 or 2 for HotAC</wsdl:documentation>
+      <wsdl:input message="tns:GetPublishedChartsATTop40RecordsSoapIn" />
+      <wsdl:output message="tns:GetPublishedChartsATTop40RecordsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMBPlayerADLink">
+      <wsdl:input message="tns:GetMBPlayerADLinkSoapIn" />
+      <wsdl:output message="tns:GetMBPlayerADLinkSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMBLogonADLink">
+      <wsdl:input message="tns:GetMBLogonADLinkSoapIn" />
+      <wsdl:output message="tns:GetMBLogonADLinkSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="VerifyMe">
+      <wsdl:input message="tns:VerifyMeSoapIn" />
+      <wsdl:output message="tns:VerifyMeSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="MBDataSvcSoap" type="tns:MBDataSvcSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetRealtimeStations_wFCCid">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetRealtimeStations_wFCCid" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRealtimeStations">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetRealtimeStations" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRealtimeDetectionsSmoothed_wFCCid">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetRealtimeDetectionsSmoothed_wFCCid" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRealtimeDetectionsSmoothed">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetRealtimeDetectionsSmoothed" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRealtimeDetectionsRaw_wFCCid">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetRealtimeDetectionsRaw_wFCCid" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRealtimeDetectionsRaw">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetRealtimeDetectionsRaw" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SongMapChangesByDate">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/SongMapChangesByDate" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStations_wFCCid">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetStations_wFCCid" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetFormats">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetFormats" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPowerPlaylist">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetPowerPlaylist" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBreaks">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetBreaks" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStations">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetStations" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSpins_wFCCid">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetSpins_wFCCid" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSpins">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetSpins" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSpins2_wFCCid">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetSpins2_wFCCid" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSpins2">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetSpins2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHistoricalSpinsByStation_wFCCid">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetHistoricalSpinsByStation_wFCCid" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHistoricalSpinsByStation">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetHistoricalSpinsByStation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStationSongHistory">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetStationSongHistory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStations7DayPlaylist">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetStations7DayPlaylist" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPublishedChart">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetPublishedChart" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPublishedChartForDate">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetPublishedChartForDate" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRollingChart">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetRollingChart" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRollingChartMediabaseALL">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetRollingChartMediabaseALL" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSongInfo">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetSongInfo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStationAirplaySummary_wFCCid">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetStationAirplaySummary_wFCCid" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStationAirplaySummary">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetStationAirplaySummary" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertMusicPointSongID">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/InsertMusicPointSongID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMixShowChart">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetMixShowChart" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSpinsbySongID">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetSpinsbySongID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSongsByArtistOrTitle">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetSongsByArtistOrTitle" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPublishedChartShowNTop40">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetPublishedChartShowNTop40" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPublishedChartsATTop40Records">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetPublishedChartsATTop40Records" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMBPlayerADLink">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetMBPlayerADLink" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMBLogonADLink">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/GetMBLogonADLink" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VerifyMe">
+      <soap:operation soapAction="http://www.mediabase.com/MBDataSvc/VerifyMe" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="MBDataSvcSoap12" type="tns:MBDataSvcSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetRealtimeStations_wFCCid">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetRealtimeStations_wFCCid" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRealtimeStations">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetRealtimeStations" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRealtimeDetectionsSmoothed_wFCCid">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetRealtimeDetectionsSmoothed_wFCCid" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRealtimeDetectionsSmoothed">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetRealtimeDetectionsSmoothed" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRealtimeDetectionsRaw_wFCCid">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetRealtimeDetectionsRaw_wFCCid" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRealtimeDetectionsRaw">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetRealtimeDetectionsRaw" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SongMapChangesByDate">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/SongMapChangesByDate" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStations_wFCCid">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetStations_wFCCid" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetFormats">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetFormats" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPowerPlaylist">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetPowerPlaylist" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBreaks">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetBreaks" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStations">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetStations" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSpins_wFCCid">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetSpins_wFCCid" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSpins">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetSpins" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSpins2_wFCCid">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetSpins2_wFCCid" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSpins2">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetSpins2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHistoricalSpinsByStation_wFCCid">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetHistoricalSpinsByStation_wFCCid" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHistoricalSpinsByStation">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetHistoricalSpinsByStation" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStationSongHistory">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetStationSongHistory" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStations7DayPlaylist">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetStations7DayPlaylist" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPublishedChart">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetPublishedChart" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPublishedChartForDate">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetPublishedChartForDate" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRollingChart">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetRollingChart" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRollingChartMediabaseALL">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetRollingChartMediabaseALL" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSongInfo">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetSongInfo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStationAirplaySummary_wFCCid">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetStationAirplaySummary_wFCCid" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStationAirplaySummary">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetStationAirplaySummary" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertMusicPointSongID">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/InsertMusicPointSongID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMixShowChart">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetMixShowChart" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSpinsbySongID">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetSpinsbySongID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSongsByArtistOrTitle">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetSongsByArtistOrTitle" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPublishedChartShowNTop40">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetPublishedChartShowNTop40" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPublishedChartsATTop40Records">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetPublishedChartsATTop40Records" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMBPlayerADLink">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetMBPlayerADLink" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMBLogonADLink">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/GetMBLogonADLink" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VerifyMe">
+      <soap12:operation soapAction="http://www.mediabase.com/MBDataSvc/VerifyMe" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="MBDataSvc">
+    <wsdl:port name="MBDataSvcSoap" binding="tns:MBDataSvcSoap">
+      <soap:address location="http://dataservice.mediabase.com/MBDataSVCbeta/MBDataSVC.asmx" />
+    </wsdl:port>
+    <wsdl:port name="MBDataSvcSoap12" binding="tns:MBDataSvcSoap12">
+      <soap12:address location="http://dataservice.mediabase.com/MBDataSVCbeta/MBDataSVC.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
